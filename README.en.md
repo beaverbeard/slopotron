@@ -31,6 +31,10 @@ Give Slopotron an existing text. It looks for empty introductions, stock grandio
 > Remove empty introductions and formulaic grandiosity from this email. Preserve the facts, request, form of address and approved wording.
 
 
+### Review interface copy
+
+Use `text_type: interface` for screens, forms, landing pages, and product emails. Slopotron matches the tone to the purpose of each element and preserves actions, product facts, and established terms.
+
 ## How to install
 
 ### For agents
