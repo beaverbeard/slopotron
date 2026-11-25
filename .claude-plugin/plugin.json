@@ -1,13 +1,13 @@
 {
   "name": "slopotron",
   "displayName": "Слопотрон",
-  "version": "1.0.5",
-  "description": "Detects and removes AI slop from Russian-language text: bureaucratese, LLM clichés and dead patterns, checked against ~100 dated markers.",
+  "version": "1.0.6",
+  "description": "Для русского языка · For Russian. Очищает тексты от нейрослопа и AI-клише, которые всех бесят. / Clears out the AI slop and clichés everyone is sick of.",
   "author": {
     "name": "Rodion Scryabin (beaverbeard)",
     "url": "https://github.com/beaverbeard"
   },
-  "homepage": "https://github.com/beaverbeard/slopotron",
+  "homepage": "https://redaktozavr.ru/rAIdactor?utm_source=skills",
   "repository": "https://github.com/beaverbeard/slopotron",
   "license": "MIT",
   "keywords": [
@@ -18,5 +18,7 @@
   ],
   "skills": [
     "./.claude/skills/"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/beaverbeard/slopotron"
 }
