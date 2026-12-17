@@ -537,9 +537,9 @@
     {
       "slug": "slopotron",
       "url": "https://github.com/beaverbeard/slopotron",
-      "public_commit": "e6b64eab65f636c1d3cc3c5cbef57983b0d816c7",
+      "public_commit": "4a90a12e9b6ea5ef02912e42a473c7400a662044",
       "archive": "slopotron.zip",
-      "sha256": "f2f8a5d38be5417c22fcd0f4ee57a9d8176ad4f051ace06263caf339f0cf4867"
+      "sha256": "7570494b5499ed96de255c3d5434562f2b6ef80a02776e25b63a8b62897787dc"
     },
     {
       "slug": "rozental",
