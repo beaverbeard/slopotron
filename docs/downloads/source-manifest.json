@@ -384,17 +384,17 @@
       "skill": "slopotron",
       "package_path": "slopotron/SKILL.md",
       "source": "branding/publication/2026-11-25/repos/slopotron/.claude/skills/slopotron/SKILL.md",
-      "public_commit": "e6b64eab65f636c1d3cc3c5cbef57983b0d816c7",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/e6b64eab65f636c1d3cc3c5cbef57983b0d816c7/.claude/skills/slopotron/SKILL.md",
-      "safe_snapshot_sha256": "6e22b0b502344f1197f2cffc917e5e5a2636657dc89772d8ffbcfbfd10ad83f0",
-      "sha256": "6e22b0b502344f1197f2cffc917e5e5a2636657dc89772d8ffbcfbfd10ad83f0"
+      "public_commit": "f49a860eac7b9f1eec214f03c1989f57773bd9e4",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/f49a860eac7b9f1eec214f03c1989f57773bd9e4/.claude/skills/slopotron/SKILL.md",
+      "safe_snapshot_sha256": "4699f6fcbd4eafd8f389055c7a71936166d5afbbcf298d5d8cc567b6b41f94c4",
+      "sha256": "4699f6fcbd4eafd8f389055c7a71936166d5afbbcf298d5d8cc567b6b41f94c4"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/agents/openai.yaml",
       "source": "branding/publication/2026-11-25/repos/slopotron/.claude/skills/slopotron/agents/openai.yaml",
-      "public_commit": "e6b64eab65f636c1d3cc3c5cbef57983b0d816c7",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/e6b64eab65f636c1d3cc3c5cbef57983b0d816c7/.claude/skills/slopotron/agents/openai.yaml",
+      "public_commit": "f49a860eac7b9f1eec214f03c1989f57773bd9e4",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/f49a860eac7b9f1eec214f03c1989f57773bd9e4/.claude/skills/slopotron/agents/openai.yaml",
       "safe_snapshot_sha256": "90fb1f8561eaf942ccbc24919c3ac9c5ab3dff4d576cdad839cf7ab1f0eb523c",
       "sha256": "90fb1f8561eaf942ccbc24919c3ac9c5ab3dff4d576cdad839cf7ab1f0eb523c"
     },
@@ -402,8 +402,8 @@
       "skill": "slopotron",
       "package_path": "slopotron/assets/brand/icon-slopotron.png",
       "source": "branding/publication/2026-11-25/repos/slopotron/.claude/skills/slopotron/assets/brand/icon-slopotron.png",
-      "public_commit": "e6b64eab65f636c1d3cc3c5cbef57983b0d816c7",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/e6b64eab65f636c1d3cc3c5cbef57983b0d816c7/.claude/skills/slopotron/assets/brand/icon-slopotron.png",
+      "public_commit": "f49a860eac7b9f1eec214f03c1989f57773bd9e4",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/f49a860eac7b9f1eec214f03c1989f57773bd9e4/.claude/skills/slopotron/assets/brand/icon-slopotron.png",
       "safe_snapshot_sha256": "242e0b692f78c9764c00fae213a4020712643cdc1b57f791b30b1223dec6ec2a",
       "sha256": "242e0b692f78c9764c00fae213a4020712643cdc1b57f791b30b1223dec6ec2a"
     },
@@ -411,10 +411,82 @@
       "skill": "slopotron",
       "package_path": "slopotron/assets/brand/icon-slopotron.svg",
       "source": "branding/publication/2026-11-25/repos/slopotron/.claude/skills/slopotron/assets/brand/icon-slopotron.svg",
-      "public_commit": "e6b64eab65f636c1d3cc3c5cbef57983b0d816c7",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/e6b64eab65f636c1d3cc3c5cbef57983b0d816c7/.claude/skills/slopotron/assets/brand/icon-slopotron.svg",
+      "public_commit": "f49a860eac7b9f1eec214f03c1989f57773bd9e4",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/f49a860eac7b9f1eec214f03c1989f57773bd9e4/.claude/skills/slopotron/assets/brand/icon-slopotron.svg",
       "safe_snapshot_sha256": "3ccea1a868dcd6aa569890954df395fa5c828a75957497358d3dfea5d623dcf5",
       "sha256": "3ccea1a868dcd6aa569890954df395fa5c828a75957497358d3dfea5d623dcf5"
+    },
+    {
+      "skill": "slopotron",
+      "package_path": "slopotron/genres/interface.md",
+      "source": "branding/publication/2026-11-25/repos/slopotron/.claude/skills/slopotron/genres/interface.md",
+      "public_commit": "f49a860eac7b9f1eec214f03c1989f57773bd9e4",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/f49a860eac7b9f1eec214f03c1989f57773bd9e4/.claude/skills/slopotron/genres/interface.md",
+      "safe_snapshot_sha256": "bc2f8a06f7903e014ba5bc007c1788a1d10b3ae9dd3fb703ae4ccc75bb63f57f",
+      "sha256": "bc2f8a06f7903e014ba5bc007c1788a1d10b3ae9dd3fb703ae4ccc75bb63f57f"
+    },
+    {
+      "skill": "slopotron",
+      "package_path": "slopotron/references/calibration.md",
+      "source": "branding/publication/2026-11-25/repos/slopotron/.claude/skills/slopotron/references/calibration.md",
+      "public_commit": "f49a860eac7b9f1eec214f03c1989f57773bd9e4",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/f49a860eac7b9f1eec214f03c1989f57773bd9e4/.claude/skills/slopotron/references/calibration.md",
+      "safe_snapshot_sha256": "78ffaf6bea78faf6685157fc39a71bde0c0d89bbb552f3fcdd28976ecf586ae6",
+      "sha256": "78ffaf6bea78faf6685157fc39a71bde0c0d89bbb552f3fcdd28976ecf586ae6"
+    },
+    {
+      "skill": "slopotron",
+      "package_path": "slopotron/references/language.md",
+      "source": "branding/publication/2026-11-25/repos/slopotron/.claude/skills/slopotron/references/language.md",
+      "public_commit": "f49a860eac7b9f1eec214f03c1989f57773bd9e4",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/f49a860eac7b9f1eec214f03c1989f57773bd9e4/.claude/skills/slopotron/references/language.md",
+      "safe_snapshot_sha256": "e547a4abe0201b7209bc2ee79d6ccf1e479d87b20e69a6deffe1b3fd2b097b1c",
+      "sha256": "e547a4abe0201b7209bc2ee79d6ccf1e479d87b20e69a6deffe1b3fd2b097b1c"
+    },
+    {
+      "skill": "slopotron",
+      "package_path": "slopotron/references/source.md",
+      "source": "branding/publication/2026-11-25/repos/slopotron/.claude/skills/slopotron/references/source.md",
+      "public_commit": "f49a860eac7b9f1eec214f03c1989f57773bd9e4",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/f49a860eac7b9f1eec214f03c1989f57773bd9e4/.claude/skills/slopotron/references/source.md",
+      "safe_snapshot_sha256": "4c58be22745b6f9c44f5b58a5e9fa08307b9f5e31415e6a0b198edfbbb6bef75",
+      "sha256": "4c58be22745b6f9c44f5b58a5e9fa08307b9f5e31415e6a0b198edfbbb6bef75"
+    },
+    {
+      "skill": "slopotron",
+      "package_path": "slopotron/references/structure.md",
+      "source": "branding/publication/2026-11-25/repos/slopotron/.claude/skills/slopotron/references/structure.md",
+      "public_commit": "f49a860eac7b9f1eec214f03c1989f57773bd9e4",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/f49a860eac7b9f1eec214f03c1989f57773bd9e4/.claude/skills/slopotron/references/structure.md",
+      "safe_snapshot_sha256": "c96c668dd22f35d475e599020f02f20a68a4a8c649716c44cecf0160c4c2537a",
+      "sha256": "c96c668dd22f35d475e599020f02f20a68a4a8c649716c44cecf0160c4c2537a"
+    },
+    {
+      "skill": "slopotron",
+      "package_path": "slopotron/references/technical.md",
+      "source": "branding/publication/2026-11-25/repos/slopotron/.claude/skills/slopotron/references/technical.md",
+      "public_commit": "f49a860eac7b9f1eec214f03c1989f57773bd9e4",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/f49a860eac7b9f1eec214f03c1989f57773bd9e4/.claude/skills/slopotron/references/technical.md",
+      "safe_snapshot_sha256": "5f03822c0ccd6d6255aa0b604cb9071cd065d9ac837cdf719a80aa0a9e7a39a5",
+      "sha256": "5f03822c0ccd6d6255aa0b604cb9071cd065d9ac837cdf719a80aa0a9e7a39a5"
+    },
+    {
+      "skill": "slopotron",
+      "package_path": "slopotron/references/voice.md",
+      "source": "branding/publication/2026-11-25/repos/slopotron/.claude/skills/slopotron/references/voice.md",
+      "public_commit": "f49a860eac7b9f1eec214f03c1989f57773bd9e4",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/f49a860eac7b9f1eec214f03c1989f57773bd9e4/.claude/skills/slopotron/references/voice.md",
+      "safe_snapshot_sha256": "788deec488f0344ab172e806cf5ae056e04c999130da29d1564e8e6ed5853cec",
+      "sha256": "788deec488f0344ab172e806cf5ae056e04c999130da29d1564e8e6ed5853cec"
+    },
+    {
+      "skill": "slopotron",
+      "package_path": "slopotron/scripts/markers.py",
+      "source": "branding/publication/2026-11-25/repos/slopotron/.claude/skills/slopotron/scripts/markers.py",
+      "public_commit": "f49a860eac7b9f1eec214f03c1989f57773bd9e4",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/f49a860eac7b9f1eec214f03c1989f57773bd9e4/.claude/skills/slopotron/scripts/markers.py",
+      "safe_snapshot_sha256": "8efb1510536b1e4ef3195ff0cf811753201c69e241b27ba71a18278c6ee75ff1",
+      "sha256": "8efb1510536b1e4ef3195ff0cf811753201c69e241b27ba71a18278c6ee75ff1"
     },
     {
       "skill": "rozental",
@@ -537,9 +609,9 @@
     {
       "slug": "slopotron",
       "url": "https://github.com/beaverbeard/slopotron",
-      "public_commit": "4a90a12e9b6ea5ef02912e42a473c7400a662044",
+      "public_commit": "f49a860eac7b9f1eec214f03c1989f57773bd9e4",
       "archive": "slopotron.zip",
-      "sha256": "7570494b5499ed96de255c3d5434562f2b6ef80a02776e25b63a8b62897787dc"
+      "sha256": "96d929215a5e03027ab64307a52b3b83be208c4c4fddd0ed4f1460efa890cd21"
     },
     {
       "slug": "rozental",
