@@ -103,3 +103,36 @@ class MultilineQuotes(unittest.TestCase):
 
     def test_quoted_occurrences_do_not_trigger_threshold(self):
         self.assertEqual(check("Однако. " * 4 + "«Он сказал:\nОднако»"), [])
+
+
+class CandidateRegressions(unittest.TestCase):
+    def test_links_keep_real_labels_and_find_unresolved_placeholders(self):
+        text = (
+            "Откройте [ссылка](https://site.ru), проверьте [дата].\n"
+            "См. [скриншот].\n\n[скриншот]: https://site.ru/image.png"
+        )
+        self.assertEqual([h["match"] for h in check(text)], ["[дата]"])
+
+    def test_tokens_are_not_substrings_of_identifiers_or_other_domains(self):
+        text = "foo_oaicite_id https://example.com.ru/help oaicite https://example.com/path"
+        self.assertEqual([h["match"] for h in check(text)], ["oaicite", "https://example.com"])
+
+    def test_quoted_code_with_nested_backticks_preserves_the_next_column(self):
+        ticks = chr(96)
+        line = f"Путь {ticks * 2}use {ticks}oaicite{ticks} here{ticks * 2} [дата]"
+        self.assertEqual(check(line), [
+            dict(kind="placeholder", line=1, column=line.index("[дата]") + 1, match="[дата]")
+        ])
+
+    def test_overlapping_phrase_does_not_inflate_connector_count(self):
+        text = "Таким образом можно сделать вывод. Кроме того. Также."
+        self.assertEqual([h["match"] for h in check(text)], ["Таким образом можно сделать вывод"])
+
+    def test_meaning_and_report_are_independent(self):
+        text = "Сумма выросла в среднем на 8% относительно марта.\nДанные за апрель приложены."
+        self.assertEqual(check(text), [dict(kind="word", line=2, column=1, match="Данные")])
+        self.assertEqual(check(text, "--text-type", "academic"), [])
+
+    def test_interface_labels_and_variables_are_not_technical_leaks(self):
+        text = "Описание\nДалее\nОтменить\n{count} заказов\nОбновите страницу."
+        self.assertEqual(check(text, "--text-type", "interface", "--post"), [])

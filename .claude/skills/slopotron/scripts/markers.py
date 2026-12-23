@@ -39,14 +39,18 @@ RULES = {
     "unicode": r"[\u202f\ue200-\ue202]",
     "nbsp": r"\u00a0",
     "citation": (
-        r"contentReference|oaicite|oai_citation|attributableIndex|(?:cite)?turn\d+search\d+"
-        r"|\[(?:cite|citation):\s*\d+\]|\[span_\d+\]\(start_span\)|grok_(?:card|render_citation_card_json)"
-        r"|【\d+†source】|[【】†]|attached_file|ppl-ai-file-upload|\]\(sandbox:/mnt/data/"
+        r"(?<!\w)(?:contentReference|oaicite|oai_citation|attributableIndex|"
+        r"(?:cite)?turn\d+search\d+|grok_(?:card|render_citation_card_json)|attached_file|ppl-ai-file-upload)(?!\w)"
+        r"|\[(?:cite|citation):\s*\d+\]|\[span_\d+\]\(start_span\)"
+        r"|【\d+†source】|[【】†]|\]\(sandbox:/mnt/data/"
         r"|vertexaisearch\.cloud\.google\.com/grounding-api-redirect|(?<!\S)\+1(?!\S)"
     ),
     "tracking": r"utm_source=(?:openai|chatgpt\.com)(?![\w.-])",
     "wrapper": r"</?think>|:::writing\{variant=|<\|(?:im_)?end\|>|\[MASK\]",
-    "placeholder": r"\[(?:конкретные примеры|скриншот|ссылка|ваше имя|дата|источник:[^]\n]+)\]|https://example\.com\b",
+    "placeholder": (
+        r"\[(?:конкретные примеры|скриншот|ссылка|ваше имя|дата|источник:[^]\n]+)\]"
+        r"|https://example\.com(?=$|[\s/?#),;!>]|[.:](?![\w.-]))"
+    ),
     "entity": r"&(?:mdash|ndash|nbsp|thinsp|laquo|raquo|ldquo|rdquo);",
     "word": WORD_FORMS,
     "phrase": phrases(
@@ -62,8 +66,32 @@ RULES = {
     "post": r"^\s*(?:[-*•]\s+|#{2,}\s+|---\s*$)|\*\*[^*\n]+:\*\*",
 }
 PATTERNS = {key: re.compile(rule, re.I) for key, rule in RULES.items()}
-INLINE_CODE = re.compile(r'(?<!`)`+[^`\n]+`+')
+BACKTICKS = re.compile(r'`+')
+INLINE_LINK_LABEL = re.compile(r"\[([^]\n]+)\](?=\([^\n)]*\))")
+LINK_DEFINITION = re.compile(r"^[ ]{0,3}\[([^]\n]+)\]:[ \t]*\S", re.M)
 QUOTE_END = {'«': '»', '‘': '’', '„': '“', '“': '”', '"': '"'}
+
+
+def mask_inline_code(line):
+    """Pair complete backtick runs of the same length."""
+    runs = list(BACKTICKS.finditer(line))
+    closing_runs = {}
+    next_run = {}
+    for index in reversed(range(len(runs))):
+        length = len(runs[index][0])
+        closing_runs[index] = next_run.get(length)
+        next_run[length] = index
+    output = []
+    start = index = 0
+    while index < len(runs):
+        closing = closing_runs[index]
+        if closing is None:
+            index += 1
+            continue
+        left, right = runs[index].start(), runs[closing].end()
+        output.extend((line[start:left], "\0" * (right - left)))
+        start, index = right, closing + 1
+    return "".join(output) + line[start:]
 
 
 def mask_quotes(text):
@@ -104,20 +132,32 @@ def prose_lines(text):
             continue
         if line.lstrip().startswith(">"):
             continue
-        yield number, INLINE_CODE.sub(lambda m: "\0" * len(m[0]), line)
+        yield number, mask_inline_code(line)
 
 
 def scan(text, text_type="general", post=False):
     hits = []
     lines = list(prose_lines(text))
     masked = mask_quotes("\n".join(line for _, line in lines))
+    reference_labels = {m[1].casefold() for m in LINK_DEFINITION.finditer(masked)}
     for (number, _), visible in zip(lines, masked.split("\n")):
+        link_starts = {m.start() for m in INLINE_LINK_LABEL.finditer(visible)}
+        phrase_spans = [m.span() for m in PATTERNS["phrase"].finditer(visible)]
         for kind, pattern in PATTERNS.items():
             if (kind == "word" and text_type in ("news", "academic", "legal")) or (kind == "post" and (not post or text_type == "interface")):
                 continue
             for m in pattern.finditer(visible):
-                if "\0" not in m[0]:
-                    hits.append(dict(kind=kind, line=number, column=m.start() + 1, match=m[0]))
+                if "\0" in m[0]:
+                    continue
+                if kind == "placeholder" and m[0].startswith("[") and (
+                    m.start() in link_starts or m[0][1:-1].casefold() in reference_labels
+                ):
+                    continue
+                if kind in ("word", "connector", "however") and any(
+                    m.start() < end and start < m.end() for start, end in phrase_spans
+                ):
+                    continue
+                hits.append(dict(kind=kind, line=number, column=m.start() + 1, match=m[0]))
     counts = Counter(h["kind"] for h in hits)
     minimum = {"however": 5, "connector": 3}
     return sorted(

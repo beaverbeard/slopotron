@@ -10,6 +10,7 @@ images in the guides, and the downloadable archive. They do not measure the
 quality of the model's edits.
 """
 import hashlib
+import io
 import json
 import re
 import unittest
@@ -100,6 +101,19 @@ class PackageTests(unittest.TestCase):
                 source = ROOT / "LICENSE" if relative == "LICENSE" else SKILL_DIR / relative
                 with self.subTest(file=name):
                     self.assertEqual(package.read(name), source.read_bytes())
+
+    def test_collection_contains_the_same_slopotron_download(self):
+        downloads = ROOT / "docs/downloads"
+        manifest_bytes = (downloads / "source-manifest.json").read_bytes()
+        manifest = json.loads(manifest_bytes)
+        with zipfile.ZipFile(downloads / "editorial-skill-sources.zip") as collection:
+            self.assertEqual(collection.read("source-manifest.json"), manifest_bytes)
+            self.assertEqual(collection.read("slopotron.zip"), (downloads / "slopotron.zip").read_bytes())
+            with zipfile.ZipFile(io.BytesIO(collection.read("slopotron.zip"))) as skill:
+                entries = [item for item in manifest["files"] if item["skill"] == "slopotron"]
+                self.assertEqual({item["package_path"] for item in entries}, set(skill.namelist()) - {"slopotron/LICENSE"})
+                for item in entries:
+                    self.assertEqual(hashlib.sha256(skill.read(item["package_path"])).hexdigest(), item["sha256"])
 
 
 if __name__ == "__main__":

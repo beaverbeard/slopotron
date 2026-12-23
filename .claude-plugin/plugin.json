@@ -1,7 +1,7 @@
 {
   "name": "slopotron",
   "displayName": "Слопотрон",
-  "version": "1.0.6",
+  "version": "1.1.0",
   "description": "Для русского языка · For Russian. Очищает тексты от нейрослопа и AI-клише, которые всех бесят. / Clears out the AI slop and clichés everyone is sick of.",
   "author": {
     "name": "Rodion Scryabin (beaverbeard)",

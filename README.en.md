@@ -16,6 +16,8 @@
 Give Slopotron an existing text. It looks for empty introductions, stock grandiosity and AI tropes: familiar images and phrases that stand in for a specific thought. It points them out and suggests focused replacements that preserve your meaning and style.
 
 
+On the second pass, Slopotron can use a local marker scan. The script runs on Python 3 without network access or third-party packages. Slopotron checks each match in context and uses the reference checklists directly when the script is unavailable.
+
 ## Example tasks
 
 ### Remove AI clichés
