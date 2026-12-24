@@ -2,7 +2,7 @@
 
     python3 -I evals/build_cases.py <клон humanizer-ru>
 
-Живые посты владельца в репозиторий не входят: их run.py берёт из папки --live.
+Живые посты в репозиторий не входят: их run.py берёт из папки --live.
 """
 import json
 import sys

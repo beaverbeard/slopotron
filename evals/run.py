@@ -28,6 +28,8 @@ TAIL = (" Это {kind}. Вопросов не задавай: ответить 
 
 def load_cases(live):
     cases = json.loads((HERE / "cases.json").read_text(encoding="utf-8"))
+    if not live:
+        return [case for case in cases if "live" not in case]
     for case in cases:
         if "live" in case:
             raw = (Path(live) / case["live"]).read_text(encoding="utf-8")
@@ -74,7 +76,7 @@ def edit(job):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", required=True)
-    parser.add_argument("--live", required=True)
+    parser.add_argument("--live", default="")
     parser.add_argument("--arms", default="plain,skill")
     parser.add_argument("--skill", default=str(ROOT / ".claude/skills/slopotron"))
     parser.add_argument("--model", default="claude-opus-5-6")
