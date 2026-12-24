@@ -68,7 +68,7 @@ class PackageTests(unittest.TestCase):
         self.assertIn("| # | Серьёзность | Категория | Нарушение | Цитата | Правка |", report)
         self.assertIn("только в Fix-режиме", report)
         self.assertIn("X/7", report)
-        checklist = SKILL.split("### Живой текст (минимум 5/7)", 1)[1].split("---", 1)[0]
+        checklist = SKILL.split("### Живой текст (диагностика)", 1)[1].split("---", 1)[0]
         self.assertEqual(checklist.count("- [ ]"), 7)
 
     def test_local_links_resolve(self):
