@@ -5,636 +5,645 @@
     {
       "skill": "redkollegiya",
       "package_path": "redkollegiya/SKILL.md",
-      "source": "branding/publication/2026-11-25/repos/redkollegiya/.claude/skills/redkollegiya/SKILL.md",
-      "public_commit": "fca4b440fe9a6aee712bd6a14a61a951b4a2d329",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/SKILL.md",
-      "safe_snapshot_sha256": "3ab34b3b65a4b489db4882a2807773d75424a40d75ada08c046928766817b948",
-      "sha256": "3ab34b3b65a4b489db4882a2807773d75424a40d75ada08c046928766817b948"
+      "source": ".claude/skills/redkollegiya/SKILL.md",
+      "sha256": "5811ddc7a82730bccff1e8983c7893b6aa69a7bbec83be360653898ede3c3760",
+      "safe_snapshot_sha256": "5811ddc7a82730bccff1e8983c7893b6aa69a7bbec83be360653898ede3c3760",
+      "public_commit": "24aaab68ecf97bb73070a5c49ed53e2997235646",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/24aaab68ecf97bb73070a5c49ed53e2997235646/.claude/skills/redkollegiya/SKILL.md"
     },
     {
       "skill": "redkollegiya",
       "package_path": "redkollegiya/agents/openai.yaml",
-      "source": "branding/publication/2026-11-25/repos/redkollegiya/.claude/skills/redkollegiya/agents/openai.yaml",
-      "public_commit": "fca4b440fe9a6aee712bd6a14a61a951b4a2d329",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/agents/openai.yaml",
+      "source": ".claude/skills/redkollegiya/agents/openai.yaml",
+      "sha256": "bfecbf2bc4229a48e1ef28b9a6c4e5db2660b74a5c1280e16392722a1c771364",
       "safe_snapshot_sha256": "bfecbf2bc4229a48e1ef28b9a6c4e5db2660b74a5c1280e16392722a1c771364",
-      "sha256": "bfecbf2bc4229a48e1ef28b9a6c4e5db2660b74a5c1280e16392722a1c771364"
+      "public_commit": "24aaab68ecf97bb73070a5c49ed53e2997235646",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/24aaab68ecf97bb73070a5c49ed53e2997235646/.claude/skills/redkollegiya/agents/openai.yaml"
     },
     {
       "skill": "redkollegiya",
       "package_path": "redkollegiya/apply.py",
-      "source": "branding/publication/2026-11-25/repos/redkollegiya/.claude/skills/redkollegiya/apply.py",
-      "public_commit": "fca4b440fe9a6aee712bd6a14a61a951b4a2d329",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/apply.py",
-      "safe_snapshot_sha256": "d08261e9adae01afcf05a45fc55ed3658bfdc89a335b4a3348df94e4c7c22762",
-      "sha256": "d08261e9adae01afcf05a45fc55ed3658bfdc89a335b4a3348df94e4c7c22762"
+      "source": ".claude/skills/redkollegiya/apply.py",
+      "sha256": "799ccf6bef8edfdce9a3ea36f867a4ac622bd671d76fb934e45f5ffcd03a3581",
+      "safe_snapshot_sha256": "799ccf6bef8edfdce9a3ea36f867a4ac622bd671d76fb934e45f5ffcd03a3581",
+      "public_commit": "24aaab68ecf97bb73070a5c49ed53e2997235646",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/24aaab68ecf97bb73070a5c49ed53e2997235646/.claude/skills/redkollegiya/apply.py"
     },
     {
       "skill": "redkollegiya",
       "package_path": "redkollegiya/assets/brand/icon-redkollegiya.png",
-      "source": "branding/publication/2026-11-25/repos/redkollegiya/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.png",
-      "public_commit": "fca4b440fe9a6aee712bd6a14a61a951b4a2d329",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.png",
+      "source": ".claude/skills/redkollegiya/assets/brand/icon-redkollegiya.png",
+      "sha256": "3d10f2b8bd4cc3c1f7f329fd6ae76ee083f53c162a578c899cb8321522fe1fe7",
       "safe_snapshot_sha256": "3d10f2b8bd4cc3c1f7f329fd6ae76ee083f53c162a578c899cb8321522fe1fe7",
-      "sha256": "3d10f2b8bd4cc3c1f7f329fd6ae76ee083f53c162a578c899cb8321522fe1fe7"
+      "public_commit": "24aaab68ecf97bb73070a5c49ed53e2997235646",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/24aaab68ecf97bb73070a5c49ed53e2997235646/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.png"
     },
     {
       "skill": "redkollegiya",
       "package_path": "redkollegiya/assets/brand/icon-redkollegiya.svg",
-      "source": "branding/publication/2026-11-25/repos/redkollegiya/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.svg",
-      "public_commit": "fca4b440fe9a6aee712bd6a14a61a951b4a2d329",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/fca4b440fe9a6aee712bd6a14a61a951b4a2d329/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.svg",
+      "source": ".claude/skills/redkollegiya/assets/brand/icon-redkollegiya.svg",
+      "sha256": "1a90fb7fd83a5498214d21fb38624d421f913c1f789cb1d3c0c60a321ab14930",
       "safe_snapshot_sha256": "1a90fb7fd83a5498214d21fb38624d421f913c1f789cb1d3c0c60a321ab14930",
-      "sha256": "1a90fb7fd83a5498214d21fb38624d421f913c1f789cb1d3c0c60a321ab14930"
+      "public_commit": "24aaab68ecf97bb73070a5c49ed53e2997235646",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/24aaab68ecf97bb73070a5c49ed53e2997235646/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.svg"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/SKILL.md",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/SKILL.md",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/SKILL.md",
-      "safe_snapshot_sha256": "77cc1efa325506c94434ece3bc2d260be680537641afd5b193326900ab2c4bdc",
-      "sha256": "77cc1efa325506c94434ece3bc2d260be680537641afd5b193326900ab2c4bdc"
+      "source": "SKILL.md",
+      "sha256": "672ad0a9a8ff993b320493d7eb8de493f63031e0d582b83752e78daba8b3bf0d",
+      "safe_snapshot_sha256": "672ad0a9a8ff993b320493d7eb8de493f63031e0d582b83752e78daba8b3bf0d",
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/SKILL.md"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/agents/openai.yaml",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/agents/openai.yaml",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/agents/openai.yaml",
+      "source": "agents/openai.yaml",
+      "sha256": "e23e97068a88d210b86abcd7c4865ee402abe93ab727d9f0d4a0c82bd83c658e",
       "safe_snapshot_sha256": "e23e97068a88d210b86abcd7c4865ee402abe93ab727d9f0d4a0c82bd83c658e",
-      "sha256": "e23e97068a88d210b86abcd7c4865ee402abe93ab727d9f0d4a0c82bd83c658e"
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/agents/openai.yaml"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/assets/brand/icon-vinogradov.png",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/assets/brand/icon-vinogradov.png",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/assets/brand/icon-vinogradov.png",
+      "source": "assets/brand/icon-vinogradov.png",
+      "sha256": "18ed1d15ddd3c5d7c3be4f03b4612a6e6abb7560b217e42473687a776ea35ceb",
       "safe_snapshot_sha256": "18ed1d15ddd3c5d7c3be4f03b4612a6e6abb7560b217e42473687a776ea35ceb",
-      "sha256": "18ed1d15ddd3c5d7c3be4f03b4612a6e6abb7560b217e42473687a776ea35ceb"
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/assets/brand/icon-vinogradov.png"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/assets/brand/icon-vinogradov.svg",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/assets/brand/icon-vinogradov.svg",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/assets/brand/icon-vinogradov.svg",
+      "source": "assets/brand/icon-vinogradov.svg",
+      "sha256": "4b53c02f4a2bd1686d722964376cb7728984138b4e6d2ceb24e5d9334f0df5a7",
       "safe_snapshot_sha256": "4b53c02f4a2bd1686d722964376cb7728984138b4e6d2ceb24e5d9334f0df5a7",
-      "sha256": "4b53c02f4a2bd1686d722964376cb7728984138b4e6d2ceb24e5d9334f0df5a7"
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/assets/brand/icon-vinogradov.svg"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/assets/brand/logo-vinogradov.png",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/assets/brand/logo-vinogradov.png",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/assets/brand/logo-vinogradov.png",
+      "source": "assets/brand/logo-vinogradov.png",
+      "sha256": "8d34691ed14b0ec9ffe1fc86b2b306550b04579789aa0807149bbed36e1fdf61",
       "safe_snapshot_sha256": "8d34691ed14b0ec9ffe1fc86b2b306550b04579789aa0807149bbed36e1fdf61",
-      "sha256": "8d34691ed14b0ec9ffe1fc86b2b306550b04579789aa0807149bbed36e1fdf61"
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/assets/brand/logo-vinogradov.png"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/assets/brand/logo-vinogradov.svg",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/assets/brand/logo-vinogradov.svg",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/assets/brand/logo-vinogradov.svg",
+      "source": "assets/brand/logo-vinogradov.svg",
+      "sha256": "339853e15040d6cae22a2b5f68837331208be4c98f5d8cd385557197fe334a91",
       "safe_snapshot_sha256": "339853e15040d6cae22a2b5f68837331208be4c98f5d8cd385557197fe334a91",
-      "sha256": "339853e15040d6cae22a2b5f68837331208be4c98f5d8cd385557197fe334a91"
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/assets/brand/logo-vinogradov.svg"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/references/extraction-guide.md",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/references/extraction-guide.md",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/references/extraction-guide.md",
+      "source": "references/extraction-guide.md",
+      "sha256": "da95a71c8175d90e70885b7727ebb7ed69ab2f79918cc342735d3ad18f634ceb",
       "safe_snapshot_sha256": "da95a71c8175d90e70885b7727ebb7ed69ab2f79918cc342735d3ad18f634ceb",
-      "sha256": "da95a71c8175d90e70885b7727ebb7ed69ab2f79918cc342735d3ad18f634ceb"
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/references/extraction-guide.md"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/references/neutral-base.example.md",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/references/neutral-base.example.md",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/references/neutral-base.example.md",
+      "source": "references/neutral-base.example.md",
+      "sha256": "863929d4b96d13e8c3eeb7bf029ff6178a2ff48e8f60699f04d324e0e6d04c74",
       "safe_snapshot_sha256": "863929d4b96d13e8c3eeb7bf029ff6178a2ff48e8f60699f04d324e0e6d04c74",
-      "sha256": "863929d4b96d13e8c3eeb7bf029ff6178a2ff48e8f60699f04d324e0e6d04c74"
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/references/neutral-base.example.md"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/references/neutral-base.md",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/references/neutral-base.md",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/references/neutral-base.md",
+      "source": "references/neutral-base.md",
+      "sha256": "aa26bc30043e9a2d32ef67b48956312cf51b3eabcb53b9039736588e4eaab67b",
       "safe_snapshot_sha256": "aa26bc30043e9a2d32ef67b48956312cf51b3eabcb53b9039736588e4eaab67b",
-      "sha256": "aa26bc30043e9a2d32ef67b48956312cf51b3eabcb53b9039736588e4eaab67b"
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/references/neutral-base.md"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/references/neutral-base.sources.json",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/references/neutral-base.sources.json",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/references/neutral-base.sources.json",
+      "source": "references/neutral-base.sources.json",
+      "sha256": "f6b05767ebba5730ca86c6e30a7a8016926ea6c05b585ee5bee93a7acd23a5a2",
       "safe_snapshot_sha256": "f6b05767ebba5730ca86c6e30a7a8016926ea6c05b585ee5bee93a7acd23a5a2",
-      "sha256": "f6b05767ebba5730ca86c6e30a7a8016926ea6c05b585ee5bee93a7acd23a5a2"
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/references/neutral-base.sources.json"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/references/universal-anti-slop.md",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/references/universal-anti-slop.md",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/references/universal-anti-slop.md",
+      "source": "references/universal-anti-slop.md",
+      "sha256": "fb431e10ce9857ba66bcc88d46950a857dacc2f8c0cc75d506773ee191f8411a",
       "safe_snapshot_sha256": "fb431e10ce9857ba66bcc88d46950a857dacc2f8c0cc75d506773ee191f8411a",
-      "sha256": "fb431e10ce9857ba66bcc88d46950a857dacc2f8c0cc75d506773ee191f8411a"
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/references/universal-anti-slop.md"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/references/voice-skill-template.md",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/references/voice-skill-template.md",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/references/voice-skill-template.md",
-      "safe_snapshot_sha256": "33db7c3d6fa12331d778a7705c810621d018289e9c9dbf210b23028287eb7ead",
-      "sha256": "33db7c3d6fa12331d778a7705c810621d018289e9c9dbf210b23028287eb7ead"
+      "source": "references/voice-skill-template.md",
+      "sha256": "96f427cc6cfb57d49cf0712277852156eec3d88c2b89c40800ea03893a722407",
+      "safe_snapshot_sha256": "96f427cc6cfb57d49cf0712277852156eec3d88c2b89c40800ea03893a722407",
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/references/voice-skill-template.md"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/scripts/analyze_corpus.py",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/scripts/analyze_corpus.py",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/scripts/analyze_corpus.py",
-      "safe_snapshot_sha256": "bb762e614e8f62a18565fec759f2c4898d2503992515c475449659a141fa0e3e",
-      "sha256": "bb762e614e8f62a18565fec759f2c4898d2503992515c475449659a141fa0e3e"
+      "source": "scripts/analyze_corpus.py",
+      "sha256": "00d7cf361934fb2147b3f73a4c3d5b2d3b517f018467f196ea75636c34041e74",
+      "safe_snapshot_sha256": "00d7cf361934fb2147b3f73a4c3d5b2d3b517f018467f196ea75636c34041e74",
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/scripts/analyze_corpus.py"
     },
     {
       "skill": "vinogradov",
       "package_path": "vinogradov/scripts/extract_telegram.py",
-      "source": "branding/publication/2026-11-25/repos/vinogradov/scripts/extract_telegram.py",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
-      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd/scripts/extract_telegram.py",
+      "source": "scripts/extract_telegram.py",
+      "sha256": "08b2f3afcc80e61cf9b3d3df9cd800acec1fd6d28239ff6087bc95f2eca62a8f",
       "safe_snapshot_sha256": "08b2f3afcc80e61cf9b3d3df9cd800acec1fd6d28239ff6087bc95f2eca62a8f",
-      "sha256": "08b2f3afcc80e61cf9b3d3df9cd800acec1fd6d28239ff6087bc95f2eca62a8f"
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9",
+      "public_file_url": "https://github.com/beaverbeard/vinogradov/blob/9fcad2939aa03110f7a01e2e3d7602185f898da9/scripts/extract_telegram.py"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/SKILL.md",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/SKILL.md",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/SKILL.md",
-      "safe_snapshot_sha256": "d3e99db9c39e8a40128ce9c6757377d7a5de01a137a8ab88d70ecc93ce5ef4c8",
-      "sha256": "d3e99db9c39e8a40128ce9c6757377d7a5de01a137a8ab88d70ecc93ce5ef4c8"
+      "source": ".claude/skills/bakhtin/SKILL.md",
+      "sha256": "376e737a754f4c958fe3acdbd6f7a79ba4a126b0b0b49ab62d5061f98951013b",
+      "safe_snapshot_sha256": "376e737a754f4c958fe3acdbd6f7a79ba4a126b0b0b49ab62d5061f98951013b",
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/SKILL.md"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/agents/openai.yaml",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/agents/openai.yaml",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/agents/openai.yaml",
+      "source": ".claude/skills/bakhtin/agents/openai.yaml",
+      "sha256": "8e298fa7df9eaa70282647389129038148d3ccb13b0ffd9319a67d8952fc4bf1",
       "safe_snapshot_sha256": "8e298fa7df9eaa70282647389129038148d3ccb13b0ffd9319a67d8952fc4bf1",
-      "sha256": "8e298fa7df9eaa70282647389129038148d3ccb13b0ffd9319a67d8952fc4bf1"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/agents/openai.yaml"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/assets/brand/icon-bakhtin.png",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/assets/brand/icon-bakhtin.png",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/assets/brand/icon-bakhtin.png",
+      "source": ".claude/skills/bakhtin/assets/brand/icon-bakhtin.png",
+      "sha256": "8f7305c5484dd1abcde5c5db61c4e02e1458f694e15a247663f45b5edcc65ee8",
       "safe_snapshot_sha256": "8f7305c5484dd1abcde5c5db61c4e02e1458f694e15a247663f45b5edcc65ee8",
-      "sha256": "8f7305c5484dd1abcde5c5db61c4e02e1458f694e15a247663f45b5edcc65ee8"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/assets/brand/icon-bakhtin.png"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/assets/brand/icon-bakhtin.svg",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/assets/brand/icon-bakhtin.svg",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/assets/brand/icon-bakhtin.svg",
+      "source": ".claude/skills/bakhtin/assets/brand/icon-bakhtin.svg",
+      "sha256": "2564bfd1fdb4903f00ed647bc12bc2f6a8a060ff81965306de1bba9267181d21",
       "safe_snapshot_sha256": "2564bfd1fdb4903f00ed647bc12bc2f6a8a060ff81965306de1bba9267181d21",
-      "sha256": "2564bfd1fdb4903f00ed647bc12bc2f6a8a060ff81965306de1bba9267181d21"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/assets/brand/icon-bakhtin.svg"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/directions/doc.md",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/directions/doc.md",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/directions/doc.md",
+      "source": ".claude/skills/bakhtin/directions/doc.md",
+      "sha256": "4510e1fb42fff8079ff3c0d7c47158c242450e4b55f40132295e095adb4c8a96",
       "safe_snapshot_sha256": "4510e1fb42fff8079ff3c0d7c47158c242450e4b55f40132295e095adb4c8a96",
-      "sha256": "4510e1fb42fff8079ff3c0d7c47158c242450e4b55f40132295e095adb4c8a96"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/directions/doc.md"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/directions/essay.md",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/directions/essay.md",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/directions/essay.md",
+      "source": ".claude/skills/bakhtin/directions/essay.md",
+      "sha256": "8dcfb661035b099797855772639c586a7218fd8197447b3f6828364f7496a301",
       "safe_snapshot_sha256": "8dcfb661035b099797855772639c586a7218fd8197447b3f6828364f7496a301",
-      "sha256": "8dcfb661035b099797855772639c586a7218fd8197447b3f6828364f7496a301"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/directions/essay.md"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/directions/letter.md",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/directions/letter.md",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/directions/letter.md",
+      "source": ".claude/skills/bakhtin/directions/letter.md",
+      "sha256": "c7959f17f0e29dd90c773eccde7ac79fd38031d34a7b5bf7028df39d94e6dc60",
       "safe_snapshot_sha256": "c7959f17f0e29dd90c773eccde7ac79fd38031d34a7b5bf7028df39d94e6dc60",
-      "sha256": "c7959f17f0e29dd90c773eccde7ac79fd38031d34a7b5bf7028df39d94e6dc60"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/directions/letter.md"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/directions/longread.md",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/directions/longread.md",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/directions/longread.md",
+      "source": ".claude/skills/bakhtin/directions/longread.md",
+      "sha256": "d83b3ab5c415e58b93eace1cf063362a54d9bae522c0d00c930109f43af6d349",
       "safe_snapshot_sha256": "d83b3ab5c415e58b93eace1cf063362a54d9bae522c0d00c930109f43af6d349",
-      "sha256": "d83b3ab5c415e58b93eace1cf063362a54d9bae522c0d00c930109f43af6d349"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/directions/longread.md"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/directions/tg-post.md",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/directions/tg-post.md",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/directions/tg-post.md",
+      "source": ".claude/skills/bakhtin/directions/tg-post.md",
+      "sha256": "565d34767df3b5d74b9a6892fa76f3644fc978cf504bbeeb6d3174c5845e96d4",
       "safe_snapshot_sha256": "565d34767df3b5d74b9a6892fa76f3644fc978cf504bbeeb6d3174c5845e96d4",
-      "sha256": "565d34767df3b5d74b9a6892fa76f3644fc978cf504bbeeb6d3174c5845e96d4"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/directions/tg-post.md"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/directions/theses.md",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/directions/theses.md",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/directions/theses.md",
+      "source": ".claude/skills/bakhtin/directions/theses.md",
+      "sha256": "fe39a44907de3eee021bf042151f065c51df8a382aaba23f595e46981d993f05",
       "safe_snapshot_sha256": "fe39a44907de3eee021bf042151f065c51df8a382aaba23f595e46981d993f05",
-      "sha256": "fe39a44907de3eee021bf042151f065c51df8a382aaba23f595e46981d993f05"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/directions/theses.md"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/scripts/voice_packet.py",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/scripts/voice_packet.py",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/scripts/voice_packet.py",
+      "source": ".claude/skills/bakhtin/scripts/voice_packet.py",
+      "sha256": "99c96b245dd4b32380e7d6f2c704d98abc2869b85b4ec04520ad2724a20d4bc6",
       "safe_snapshot_sha256": "99c96b245dd4b32380e7d6f2c704d98abc2869b85b4ec04520ad2724a20d4bc6",
-      "sha256": "99c96b245dd4b32380e7d6f2c704d98abc2869b85b4ec04520ad2724a20d4bc6"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/scripts/voice_packet.py"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/voice/_template.md",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/voice/_template.md",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/voice/_template.md",
+      "source": ".claude/skills/bakhtin/voice/_template.md",
+      "sha256": "63006e4bbf6a9bb4e03598621167f07cfab2185e857bb616c5e549f1b64db5ec",
       "safe_snapshot_sha256": "63006e4bbf6a9bb4e03598621167f07cfab2185e857bb616c5e549f1b64db5ec",
-      "sha256": "63006e4bbf6a9bb4e03598621167f07cfab2185e857bb616c5e549f1b64db5ec"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/voice/_template.md"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/voice/neutral-base.example.md",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/voice/neutral-base.example.md",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/voice/neutral-base.example.md",
+      "source": ".claude/skills/bakhtin/voice/neutral-base.example.md",
+      "sha256": "863929d4b96d13e8c3eeb7bf029ff6178a2ff48e8f60699f04d324e0e6d04c74",
       "safe_snapshot_sha256": "863929d4b96d13e8c3eeb7bf029ff6178a2ff48e8f60699f04d324e0e6d04c74",
-      "sha256": "863929d4b96d13e8c3eeb7bf029ff6178a2ff48e8f60699f04d324e0e6d04c74"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/voice/neutral-base.example.md"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/voice/neutral-base.md",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/voice/neutral-base.md",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/voice/neutral-base.md",
+      "source": ".claude/skills/bakhtin/voice/neutral-base.md",
+      "sha256": "aa26bc30043e9a2d32ef67b48956312cf51b3eabcb53b9039736588e4eaab67b",
       "safe_snapshot_sha256": "aa26bc30043e9a2d32ef67b48956312cf51b3eabcb53b9039736588e4eaab67b",
-      "sha256": "aa26bc30043e9a2d32ef67b48956312cf51b3eabcb53b9039736588e4eaab67b"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/voice/neutral-base.md"
     },
     {
       "skill": "bakhtin",
       "package_path": "bakhtin/voice/neutral-base.sources.json",
-      "source": "branding/publication/2026-11-25/repos/bakhtin/.claude/skills/bakhtin/voice/neutral-base.sources.json",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
-      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/f966bd1ff0e632755141d989a30ff0dc9d662474/.claude/skills/bakhtin/voice/neutral-base.sources.json",
+      "source": ".claude/skills/bakhtin/voice/neutral-base.sources.json",
+      "sha256": "f6b05767ebba5730ca86c6e30a7a8016926ea6c05b585ee5bee93a7acd23a5a2",
       "safe_snapshot_sha256": "f6b05767ebba5730ca86c6e30a7a8016926ea6c05b585ee5bee93a7acd23a5a2",
-      "sha256": "f6b05767ebba5730ca86c6e30a7a8016926ea6c05b585ee5bee93a7acd23a5a2"
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c",
+      "public_file_url": "https://github.com/beaverbeard/bakhtin/blob/5ddd80a19ff82c08490d5640d54098fcd6b5be8c/.claude/skills/bakhtin/voice/neutral-base.sources.json"
     },
     {
       "skill": "chukovsky",
       "package_path": "chukovsky/SKILL.md",
-      "source": "branding/publication/2026-11-25/repos/chukovsky/.claude/skills/chukovsky/SKILL.md",
-      "public_commit": "5b9166bf72c6449c9ab58ce4a1e78325ec884a91",
-      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/5b9166bf72c6449c9ab58ce4a1e78325ec884a91/.claude/skills/chukovsky/SKILL.md",
-      "safe_snapshot_sha256": "59c6be9ea0a097d1a674f1edfabd12cf6fa0590073d0d50a62c6cfd36a64ffd3",
-      "sha256": "59c6be9ea0a097d1a674f1edfabd12cf6fa0590073d0d50a62c6cfd36a64ffd3"
+      "source": ".claude/skills/chukovsky/SKILL.md",
+      "sha256": "607b864a65dbeb5d3c72e477a64e229207c5ba80677cda8c18cfdb728895424f",
+      "safe_snapshot_sha256": "607b864a65dbeb5d3c72e477a64e229207c5ba80677cda8c18cfdb728895424f",
+      "public_commit": "093e5c2470f2be6a9be30589d1e8a20f8b0edecb",
+      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/093e5c2470f2be6a9be30589d1e8a20f8b0edecb/.claude/skills/chukovsky/SKILL.md"
     },
     {
       "skill": "chukovsky",
       "package_path": "chukovsky/agents/openai.yaml",
-      "source": "branding/publication/2026-11-25/repos/chukovsky/.claude/skills/chukovsky/agents/openai.yaml",
-      "public_commit": "5b9166bf72c6449c9ab58ce4a1e78325ec884a91",
-      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/5b9166bf72c6449c9ab58ce4a1e78325ec884a91/.claude/skills/chukovsky/agents/openai.yaml",
+      "source": ".claude/skills/chukovsky/agents/openai.yaml",
+      "sha256": "b2a92dde10ba01483e5edca80c5ab4c53aec48447201456ea956f5a9774fbc45",
       "safe_snapshot_sha256": "b2a92dde10ba01483e5edca80c5ab4c53aec48447201456ea956f5a9774fbc45",
-      "sha256": "b2a92dde10ba01483e5edca80c5ab4c53aec48447201456ea956f5a9774fbc45"
+      "public_commit": "093e5c2470f2be6a9be30589d1e8a20f8b0edecb",
+      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/093e5c2470f2be6a9be30589d1e8a20f8b0edecb/.claude/skills/chukovsky/agents/openai.yaml"
     },
     {
       "skill": "chukovsky",
       "package_path": "chukovsky/assets/brand/icon-chukovsky.png",
-      "source": "branding/publication/2026-11-25/repos/chukovsky/.claude/skills/chukovsky/assets/brand/icon-chukovsky.png",
-      "public_commit": "5b9166bf72c6449c9ab58ce4a1e78325ec884a91",
-      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/5b9166bf72c6449c9ab58ce4a1e78325ec884a91/.claude/skills/chukovsky/assets/brand/icon-chukovsky.png",
+      "source": ".claude/skills/chukovsky/assets/brand/icon-chukovsky.png",
+      "sha256": "1bb27895b7d8357f3887a822301a49d65c8e873c8091e20f190980ce8806924f",
       "safe_snapshot_sha256": "1bb27895b7d8357f3887a822301a49d65c8e873c8091e20f190980ce8806924f",
-      "sha256": "1bb27895b7d8357f3887a822301a49d65c8e873c8091e20f190980ce8806924f"
+      "public_commit": "093e5c2470f2be6a9be30589d1e8a20f8b0edecb",
+      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/093e5c2470f2be6a9be30589d1e8a20f8b0edecb/.claude/skills/chukovsky/assets/brand/icon-chukovsky.png"
     },
     {
       "skill": "chukovsky",
       "package_path": "chukovsky/assets/brand/icon-chukovsky.svg",
-      "source": "branding/publication/2026-11-25/repos/chukovsky/.claude/skills/chukovsky/assets/brand/icon-chukovsky.svg",
-      "public_commit": "5b9166bf72c6449c9ab58ce4a1e78325ec884a91",
-      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/5b9166bf72c6449c9ab58ce4a1e78325ec884a91/.claude/skills/chukovsky/assets/brand/icon-chukovsky.svg",
+      "source": ".claude/skills/chukovsky/assets/brand/icon-chukovsky.svg",
+      "sha256": "4ae2e0ab1947a98473faa0bb33267b649576bf7708dde17e5285c984af3fac21",
       "safe_snapshot_sha256": "4ae2e0ab1947a98473faa0bb33267b649576bf7708dde17e5285c984af3fac21",
-      "sha256": "4ae2e0ab1947a98473faa0bb33267b649576bf7708dde17e5285c984af3fac21"
+      "public_commit": "093e5c2470f2be6a9be30589d1e8a20f8b0edecb",
+      "public_file_url": "https://github.com/beaverbeard/chukovsky/blob/093e5c2470f2be6a9be30589d1e8a20f8b0edecb/.claude/skills/chukovsky/assets/brand/icon-chukovsky.svg"
     },
     {
       "skill": "agranovsky",
       "package_path": "agranovsky/SKILL.md",
-      "source": "branding/publication/2026-11-25/repos/agranovsky/.claude/skills/agranovsky/SKILL.md",
-      "public_commit": "82113074cae5fa766dc0684dbbb6a30b842a96e3",
-      "public_file_url": "https://github.com/beaverbeard/agranovsky/blob/82113074cae5fa766dc0684dbbb6a30b842a96e3/.claude/skills/agranovsky/SKILL.md",
-      "safe_snapshot_sha256": "1e9076bb996884eb8717862d0b6e72a38457d0a801b87f680ff649b8960e2c3f",
-      "sha256": "1e9076bb996884eb8717862d0b6e72a38457d0a801b87f680ff649b8960e2c3f"
+      "source": ".claude/skills/agranovsky/SKILL.md",
+      "sha256": "8ed2a750d2ab49187f7c7b501182ee0c077eb4e2bdbc34d69f8cd3392493a75c",
+      "safe_snapshot_sha256": "8ed2a750d2ab49187f7c7b501182ee0c077eb4e2bdbc34d69f8cd3392493a75c",
+      "public_commit": "5b80d588a2e58ed3df6338e03e3e98ceec83b91b",
+      "public_file_url": "https://github.com/beaverbeard/agranovsky/blob/5b80d588a2e58ed3df6338e03e3e98ceec83b91b/.claude/skills/agranovsky/SKILL.md"
     },
     {
       "skill": "agranovsky",
       "package_path": "agranovsky/agents/openai.yaml",
-      "source": "branding/publication/2026-11-25/repos/agranovsky/.claude/skills/agranovsky/agents/openai.yaml",
-      "public_commit": "82113074cae5fa766dc0684dbbb6a30b842a96e3",
-      "public_file_url": "https://github.com/beaverbeard/agranovsky/blob/82113074cae5fa766dc0684dbbb6a30b842a96e3/.claude/skills/agranovsky/agents/openai.yaml",
+      "source": ".claude/skills/agranovsky/agents/openai.yaml",
+      "sha256": "542eeeff18e5d42df63ee197cd5adea4ff57ed34c13a0c0d7a4779b2e6d24f6a",
       "safe_snapshot_sha256": "542eeeff18e5d42df63ee197cd5adea4ff57ed34c13a0c0d7a4779b2e6d24f6a",
-      "sha256": "542eeeff18e5d42df63ee197cd5adea4ff57ed34c13a0c0d7a4779b2e6d24f6a"
+      "public_commit": "5b80d588a2e58ed3df6338e03e3e98ceec83b91b",
+      "public_file_url": "https://github.com/beaverbeard/agranovsky/blob/5b80d588a2e58ed3df6338e03e3e98ceec83b91b/.claude/skills/agranovsky/agents/openai.yaml"
     },
     {
       "skill": "agranovsky",
       "package_path": "agranovsky/assets/brand/icon-agranovsky.png",
-      "source": "branding/publication/2026-11-25/repos/agranovsky/.claude/skills/agranovsky/assets/brand/icon-agranovsky.png",
-      "public_commit": "82113074cae5fa766dc0684dbbb6a30b842a96e3",
-      "public_file_url": "https://github.com/beaverbeard/agranovsky/blob/82113074cae5fa766dc0684dbbb6a30b842a96e3/.claude/skills/agranovsky/assets/brand/icon-agranovsky.png",
+      "source": ".claude/skills/agranovsky/assets/brand/icon-agranovsky.png",
+      "sha256": "b8b736b369d3191c59edf0c442283ffe3179bfbf378f8bf8ad24c8a0a6b0bb2c",
       "safe_snapshot_sha256": "b8b736b369d3191c59edf0c442283ffe3179bfbf378f8bf8ad24c8a0a6b0bb2c",
-      "sha256": "b8b736b369d3191c59edf0c442283ffe3179bfbf378f8bf8ad24c8a0a6b0bb2c"
+      "public_commit": "5b80d588a2e58ed3df6338e03e3e98ceec83b91b",
+      "public_file_url": "https://github.com/beaverbeard/agranovsky/blob/5b80d588a2e58ed3df6338e03e3e98ceec83b91b/.claude/skills/agranovsky/assets/brand/icon-agranovsky.png"
     },
     {
       "skill": "agranovsky",
       "package_path": "agranovsky/assets/brand/icon-agranovsky.svg",
-      "source": "branding/publication/2026-11-25/repos/agranovsky/.claude/skills/agranovsky/assets/brand/icon-agranovsky.svg",
-      "public_commit": "82113074cae5fa766dc0684dbbb6a30b842a96e3",
-      "public_file_url": "https://github.com/beaverbeard/agranovsky/blob/82113074cae5fa766dc0684dbbb6a30b842a96e3/.claude/skills/agranovsky/assets/brand/icon-agranovsky.svg",
+      "source": ".claude/skills/agranovsky/assets/brand/icon-agranovsky.svg",
+      "sha256": "ea50b842083b9583a117e449da3d00b2b30249b1d4b111439dd03b4d28590184",
       "safe_snapshot_sha256": "ea50b842083b9583a117e449da3d00b2b30249b1d4b111439dd03b4d28590184",
-      "sha256": "ea50b842083b9583a117e449da3d00b2b30249b1d4b111439dd03b4d28590184"
+      "public_commit": "5b80d588a2e58ed3df6338e03e3e98ceec83b91b",
+      "public_file_url": "https://github.com/beaverbeard/agranovsky/blob/5b80d588a2e58ed3df6338e03e3e98ceec83b91b/.claude/skills/agranovsky/assets/brand/icon-agranovsky.svg"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/SKILL.md",
       "source": ".claude/skills/slopotron/SKILL.md",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/d8528f9722de5a616e022ba92e2a9770ecb671bd/.claude/skills/slopotron/SKILL.md",
-      "safe_snapshot_sha256": "e5254a71adcdfdd1ae9cf3f15967ebb754552da3981b64c70262b41bcc4c3269",
-      "sha256": "e5254a71adcdfdd1ae9cf3f15967ebb754552da3981b64c70262b41bcc4c3269"
+      "sha256": "7fd28ec470ff753bd42d87ae371800758035e81d5cb659824beab85575f9d1f8",
+      "safe_snapshot_sha256": "7fd28ec470ff753bd42d87ae371800758035e81d5cb659824beab85575f9d1f8",
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/SKILL.md"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/agents/openai.yaml",
       "source": ".claude/skills/slopotron/agents/openai.yaml",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/d8528f9722de5a616e022ba92e2a9770ecb671bd/.claude/skills/slopotron/agents/openai.yaml",
+      "sha256": "90fb1f8561eaf942ccbc24919c3ac9c5ab3dff4d576cdad839cf7ab1f0eb523c",
       "safe_snapshot_sha256": "90fb1f8561eaf942ccbc24919c3ac9c5ab3dff4d576cdad839cf7ab1f0eb523c",
-      "sha256": "90fb1f8561eaf942ccbc24919c3ac9c5ab3dff4d576cdad839cf7ab1f0eb523c"
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/agents/openai.yaml"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/assets/brand/icon-slopotron.png",
       "source": ".claude/skills/slopotron/assets/brand/icon-slopotron.png",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/d8528f9722de5a616e022ba92e2a9770ecb671bd/.claude/skills/slopotron/assets/brand/icon-slopotron.png",
+      "sha256": "242e0b692f78c9764c00fae213a4020712643cdc1b57f791b30b1223dec6ec2a",
       "safe_snapshot_sha256": "242e0b692f78c9764c00fae213a4020712643cdc1b57f791b30b1223dec6ec2a",
-      "sha256": "242e0b692f78c9764c00fae213a4020712643cdc1b57f791b30b1223dec6ec2a"
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/assets/brand/icon-slopotron.png"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/assets/brand/icon-slopotron.svg",
       "source": ".claude/skills/slopotron/assets/brand/icon-slopotron.svg",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/d8528f9722de5a616e022ba92e2a9770ecb671bd/.claude/skills/slopotron/assets/brand/icon-slopotron.svg",
+      "sha256": "3ccea1a868dcd6aa569890954df395fa5c828a75957497358d3dfea5d623dcf5",
       "safe_snapshot_sha256": "3ccea1a868dcd6aa569890954df395fa5c828a75957497358d3dfea5d623dcf5",
-      "sha256": "3ccea1a868dcd6aa569890954df395fa5c828a75957497358d3dfea5d623dcf5"
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/assets/brand/icon-slopotron.svg"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/genres/interface.md",
       "source": ".claude/skills/slopotron/genres/interface.md",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/d8528f9722de5a616e022ba92e2a9770ecb671bd/.claude/skills/slopotron/genres/interface.md",
+      "sha256": "2cd387ab3a58cbf0312c1f352b6c323e3511bd88b45463f299a8987c9054b228",
       "safe_snapshot_sha256": "2cd387ab3a58cbf0312c1f352b6c323e3511bd88b45463f299a8987c9054b228",
-      "sha256": "2cd387ab3a58cbf0312c1f352b6c323e3511bd88b45463f299a8987c9054b228"
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/genres/interface.md"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/references/calibration.md",
       "source": ".claude/skills/slopotron/references/calibration.md",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/d8528f9722de5a616e022ba92e2a9770ecb671bd/.claude/skills/slopotron/references/calibration.md",
+      "sha256": "78ffaf6bea78faf6685157fc39a71bde0c0d89bbb552f3fcdd28976ecf586ae6",
       "safe_snapshot_sha256": "78ffaf6bea78faf6685157fc39a71bde0c0d89bbb552f3fcdd28976ecf586ae6",
-      "sha256": "78ffaf6bea78faf6685157fc39a71bde0c0d89bbb552f3fcdd28976ecf586ae6"
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/references/calibration.md"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/references/language.md",
       "source": ".claude/skills/slopotron/references/language.md",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/d8528f9722de5a616e022ba92e2a9770ecb671bd/.claude/skills/slopotron/references/language.md",
+      "sha256": "9169ecc3ffe107102efc85f6f84bb32ec6a4c356c998e314e446133266ef8748",
       "safe_snapshot_sha256": "9169ecc3ffe107102efc85f6f84bb32ec6a4c356c998e314e446133266ef8748",
-      "sha256": "9169ecc3ffe107102efc85f6f84bb32ec6a4c356c998e314e446133266ef8748"
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/references/language.md"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/references/source.md",
       "source": ".claude/skills/slopotron/references/source.md",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/d8528f9722de5a616e022ba92e2a9770ecb671bd/.claude/skills/slopotron/references/source.md",
+      "sha256": "4c58be22745b6f9c44f5b58a5e9fa08307b9f5e31415e6a0b198edfbbb6bef75",
       "safe_snapshot_sha256": "4c58be22745b6f9c44f5b58a5e9fa08307b9f5e31415e6a0b198edfbbb6bef75",
-      "sha256": "4c58be22745b6f9c44f5b58a5e9fa08307b9f5e31415e6a0b198edfbbb6bef75"
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/references/source.md"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/references/structure.md",
       "source": ".claude/skills/slopotron/references/structure.md",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/d8528f9722de5a616e022ba92e2a9770ecb671bd/.claude/skills/slopotron/references/structure.md",
+      "sha256": "a7741b1827a4a767e072df72d964dafc868ad895b82f7fa9a83e9660dd2a8700",
       "safe_snapshot_sha256": "a7741b1827a4a767e072df72d964dafc868ad895b82f7fa9a83e9660dd2a8700",
-      "sha256": "a7741b1827a4a767e072df72d964dafc868ad895b82f7fa9a83e9660dd2a8700"
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/references/structure.md"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/references/technical.md",
       "source": ".claude/skills/slopotron/references/technical.md",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/d8528f9722de5a616e022ba92e2a9770ecb671bd/.claude/skills/slopotron/references/technical.md",
+      "sha256": "5f03822c0ccd6d6255aa0b604cb9071cd065d9ac837cdf719a80aa0a9e7a39a5",
       "safe_snapshot_sha256": "5f03822c0ccd6d6255aa0b604cb9071cd065d9ac837cdf719a80aa0a9e7a39a5",
-      "sha256": "5f03822c0ccd6d6255aa0b604cb9071cd065d9ac837cdf719a80aa0a9e7a39a5"
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/references/technical.md"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/references/voice.md",
       "source": ".claude/skills/slopotron/references/voice.md",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/d8528f9722de5a616e022ba92e2a9770ecb671bd/.claude/skills/slopotron/references/voice.md",
+      "sha256": "0ca6a3ec02bd279233f6123dc857bd73808fb223865d9b500cc7db1c08790229",
       "safe_snapshot_sha256": "0ca6a3ec02bd279233f6123dc857bd73808fb223865d9b500cc7db1c08790229",
-      "sha256": "0ca6a3ec02bd279233f6123dc857bd73808fb223865d9b500cc7db1c08790229"
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/references/voice.md"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/scripts/compare.py",
       "source": ".claude/skills/slopotron/scripts/compare.py",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/d8528f9722de5a616e022ba92e2a9770ecb671bd/.claude/skills/slopotron/scripts/compare.py",
-      "safe_snapshot_sha256": "c8ba4ab37d329bb0dd2f54d4e0723d1e717ea925aaed7669fa1950168400deb6",
-      "sha256": "c8ba4ab37d329bb0dd2f54d4e0723d1e717ea925aaed7669fa1950168400deb6"
+      "sha256": "ac50516c6214c879eb386b35cdd767d3e1644557cc15ab4053bb7f065b348ca8",
+      "safe_snapshot_sha256": "ac50516c6214c879eb386b35cdd767d3e1644557cc15ab4053bb7f065b348ca8",
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/scripts/compare.py"
     },
     {
       "skill": "slopotron",
       "package_path": "slopotron/scripts/markers.py",
       "source": ".claude/skills/slopotron/scripts/markers.py",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
-      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/d8528f9722de5a616e022ba92e2a9770ecb671bd/.claude/skills/slopotron/scripts/markers.py",
-      "safe_snapshot_sha256": "babc07ba36512ac76b95c6a2a9264e57497a2c0455e4ba99f14da43d7fef9149",
-      "sha256": "babc07ba36512ac76b95c6a2a9264e57497a2c0455e4ba99f14da43d7fef9149"
+      "sha256": "14baf495ee820ab84b7717ababe64b0afa467c4eabc1d234044a2ae4757295e3",
+      "safe_snapshot_sha256": "14baf495ee820ab84b7717ababe64b0afa467c4eabc1d234044a2ae4757295e3",
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8",
+      "public_file_url": "https://github.com/beaverbeard/slopotron/blob/a2d7a24ce0c04614e6c456cb38709d0a30d132e8/.claude/skills/slopotron/scripts/markers.py"
     },
     {
       "skill": "rozental",
       "package_path": "rozental/SKILL.md",
-      "source": "branding/publication/2026-11-25/repos/rozental/.claude/skills/rozental/SKILL.md",
-      "public_commit": "cfb2ad330cd618e3706be3d26dd12e94ed8c201e",
-      "public_file_url": "https://github.com/beaverbeard/rozental/blob/cfb2ad330cd618e3706be3d26dd12e94ed8c201e/.claude/skills/rozental/SKILL.md",
-      "safe_snapshot_sha256": "a3c2627609ea3e407bcf54b4a9df455e2b594fb94c313bb11eb2a9528ad54b1f",
-      "sha256": "a3c2627609ea3e407bcf54b4a9df455e2b594fb94c313bb11eb2a9528ad54b1f"
+      "source": ".claude/skills/rozental/SKILL.md",
+      "sha256": "715e042a183e6c58de776f4286c82e5cafb00154cacd2a335dd8fd0093781402",
+      "safe_snapshot_sha256": "715e042a183e6c58de776f4286c82e5cafb00154cacd2a335dd8fd0093781402",
+      "public_commit": "991e3fa1044a9b1d1cb56dc2c027f6e2bcd043eb",
+      "public_file_url": "https://github.com/beaverbeard/rozental/blob/991e3fa1044a9b1d1cb56dc2c027f6e2bcd043eb/.claude/skills/rozental/SKILL.md"
     },
     {
       "skill": "rozental",
       "package_path": "rozental/agents/openai.yaml",
-      "source": "branding/publication/2026-11-25/repos/rozental/.claude/skills/rozental/agents/openai.yaml",
-      "public_commit": "cfb2ad330cd618e3706be3d26dd12e94ed8c201e",
-      "public_file_url": "https://github.com/beaverbeard/rozental/blob/cfb2ad330cd618e3706be3d26dd12e94ed8c201e/.claude/skills/rozental/agents/openai.yaml",
+      "source": ".claude/skills/rozental/agents/openai.yaml",
+      "sha256": "9c9b02ad103477e845df66f961656db5acdc4536d2470a9ed08d79b1097de9f1",
       "safe_snapshot_sha256": "9c9b02ad103477e845df66f961656db5acdc4536d2470a9ed08d79b1097de9f1",
-      "sha256": "9c9b02ad103477e845df66f961656db5acdc4536d2470a9ed08d79b1097de9f1"
+      "public_commit": "991e3fa1044a9b1d1cb56dc2c027f6e2bcd043eb",
+      "public_file_url": "https://github.com/beaverbeard/rozental/blob/991e3fa1044a9b1d1cb56dc2c027f6e2bcd043eb/.claude/skills/rozental/agents/openai.yaml"
     },
     {
       "skill": "rozental",
       "package_path": "rozental/assets/brand/icon-rozental.png",
-      "source": "branding/publication/2026-11-25/repos/rozental/.claude/skills/rozental/assets/brand/icon-rozental.png",
-      "public_commit": "cfb2ad330cd618e3706be3d26dd12e94ed8c201e",
-      "public_file_url": "https://github.com/beaverbeard/rozental/blob/cfb2ad330cd618e3706be3d26dd12e94ed8c201e/.claude/skills/rozental/assets/brand/icon-rozental.png",
+      "source": ".claude/skills/rozental/assets/brand/icon-rozental.png",
+      "sha256": "5490093483340b56d8a68ee028b6ab8708b6169013b2840fd1ed6cbb7dc5bfe7",
       "safe_snapshot_sha256": "5490093483340b56d8a68ee028b6ab8708b6169013b2840fd1ed6cbb7dc5bfe7",
-      "sha256": "5490093483340b56d8a68ee028b6ab8708b6169013b2840fd1ed6cbb7dc5bfe7"
+      "public_commit": "991e3fa1044a9b1d1cb56dc2c027f6e2bcd043eb",
+      "public_file_url": "https://github.com/beaverbeard/rozental/blob/991e3fa1044a9b1d1cb56dc2c027f6e2bcd043eb/.claude/skills/rozental/assets/brand/icon-rozental.png"
     },
     {
       "skill": "rozental",
       "package_path": "rozental/assets/brand/icon-rozental.svg",
-      "source": "branding/publication/2026-11-25/repos/rozental/.claude/skills/rozental/assets/brand/icon-rozental.svg",
-      "public_commit": "cfb2ad330cd618e3706be3d26dd12e94ed8c201e",
-      "public_file_url": "https://github.com/beaverbeard/rozental/blob/cfb2ad330cd618e3706be3d26dd12e94ed8c201e/.claude/skills/rozental/assets/brand/icon-rozental.svg",
+      "source": ".claude/skills/rozental/assets/brand/icon-rozental.svg",
+      "sha256": "69f352af515edc4e6a3afb87a086377b2a0cc06482085499f85b328ea33df03b",
       "safe_snapshot_sha256": "69f352af515edc4e6a3afb87a086377b2a0cc06482085499f85b328ea33df03b",
-      "sha256": "69f352af515edc4e6a3afb87a086377b2a0cc06482085499f85b328ea33df03b"
+      "public_commit": "991e3fa1044a9b1d1cb56dc2c027f6e2bcd043eb",
+      "public_file_url": "https://github.com/beaverbeard/rozental/blob/991e3fa1044a9b1d1cb56dc2c027f6e2bcd043eb/.claude/skills/rozental/assets/brand/icon-rozental.svg"
     },
     {
       "skill": "milchin",
       "package_path": "milchin/SKILL.md",
-      "source": "branding/publication/2026-11-25/repos/milchin/.claude/skills/milchin/SKILL.md",
-      "public_commit": "81e378aa75473780eb7696e2fb441e788fe6d2e2",
-      "public_file_url": "https://github.com/beaverbeard/milchin/blob/81e378aa75473780eb7696e2fb441e788fe6d2e2/.claude/skills/milchin/SKILL.md",
-      "safe_snapshot_sha256": "5e949095403407088ab75d55f330e63c57a3d67e969cc089e2dd5062a7cabcdb",
-      "sha256": "5e949095403407088ab75d55f330e63c57a3d67e969cc089e2dd5062a7cabcdb"
+      "source": ".claude/skills/milchin/SKILL.md",
+      "sha256": "71dc6cfee9e2b8d35ca8426e6a8d435c8d45c86336ef3a107f64ea8b3968b20d",
+      "safe_snapshot_sha256": "71dc6cfee9e2b8d35ca8426e6a8d435c8d45c86336ef3a107f64ea8b3968b20d",
+      "public_commit": "4cec3ac50be04ba016891c0851738279ebc5336d",
+      "public_file_url": "https://github.com/beaverbeard/milchin/blob/4cec3ac50be04ba016891c0851738279ebc5336d/.claude/skills/milchin/SKILL.md"
     },
     {
       "skill": "milchin",
       "package_path": "milchin/agents/openai.yaml",
-      "source": "branding/publication/2026-11-25/repos/milchin/.claude/skills/milchin/agents/openai.yaml",
-      "public_commit": "81e378aa75473780eb7696e2fb441e788fe6d2e2",
-      "public_file_url": "https://github.com/beaverbeard/milchin/blob/81e378aa75473780eb7696e2fb441e788fe6d2e2/.claude/skills/milchin/agents/openai.yaml",
+      "source": ".claude/skills/milchin/agents/openai.yaml",
+      "sha256": "e010d15848a1740f9e3db058ef2c54e12f38c99e5245b97f4815390b631dc151",
       "safe_snapshot_sha256": "e010d15848a1740f9e3db058ef2c54e12f38c99e5245b97f4815390b631dc151",
-      "sha256": "e010d15848a1740f9e3db058ef2c54e12f38c99e5245b97f4815390b631dc151"
+      "public_commit": "4cec3ac50be04ba016891c0851738279ebc5336d",
+      "public_file_url": "https://github.com/beaverbeard/milchin/blob/4cec3ac50be04ba016891c0851738279ebc5336d/.claude/skills/milchin/agents/openai.yaml"
     },
     {
       "skill": "milchin",
       "package_path": "milchin/assets/brand/icon-milchin.png",
-      "source": "branding/publication/2026-11-25/repos/milchin/.claude/skills/milchin/assets/brand/icon-milchin.png",
-      "public_commit": "81e378aa75473780eb7696e2fb441e788fe6d2e2",
-      "public_file_url": "https://github.com/beaverbeard/milchin/blob/81e378aa75473780eb7696e2fb441e788fe6d2e2/.claude/skills/milchin/assets/brand/icon-milchin.png",
+      "source": ".claude/skills/milchin/assets/brand/icon-milchin.png",
+      "sha256": "69a5d58a7d198a1d827acad9953eb5b3754b31d3ec25eca2d1b022abc6b634d7",
       "safe_snapshot_sha256": "69a5d58a7d198a1d827acad9953eb5b3754b31d3ec25eca2d1b022abc6b634d7",
-      "sha256": "69a5d58a7d198a1d827acad9953eb5b3754b31d3ec25eca2d1b022abc6b634d7"
+      "public_commit": "4cec3ac50be04ba016891c0851738279ebc5336d",
+      "public_file_url": "https://github.com/beaverbeard/milchin/blob/4cec3ac50be04ba016891c0851738279ebc5336d/.claude/skills/milchin/assets/brand/icon-milchin.png"
     },
     {
       "skill": "milchin",
       "package_path": "milchin/assets/brand/icon-milchin.svg",
-      "source": "branding/publication/2026-11-25/repos/milchin/.claude/skills/milchin/assets/brand/icon-milchin.svg",
-      "public_commit": "81e378aa75473780eb7696e2fb441e788fe6d2e2",
-      "public_file_url": "https://github.com/beaverbeard/milchin/blob/81e378aa75473780eb7696e2fb441e788fe6d2e2/.claude/skills/milchin/assets/brand/icon-milchin.svg",
+      "source": ".claude/skills/milchin/assets/brand/icon-milchin.svg",
+      "sha256": "c8e277397e93f5ae9277fc807dd51f250587adcad2dd5209b09f3e58fa3da1b8",
       "safe_snapshot_sha256": "c8e277397e93f5ae9277fc807dd51f250587adcad2dd5209b09f3e58fa3da1b8",
-      "sha256": "c8e277397e93f5ae9277fc807dd51f250587adcad2dd5209b09f3e58fa3da1b8"
+      "public_commit": "4cec3ac50be04ba016891c0851738279ebc5336d",
+      "public_file_url": "https://github.com/beaverbeard/milchin/blob/4cec3ac50be04ba016891c0851738279ebc5336d/.claude/skills/milchin/assets/brand/icon-milchin.svg"
     },
     {
       "skill": "milchin",
       "package_path": "milchin/milchin.py",
-      "source": "branding/publication/2026-11-25/repos/milchin/.claude/skills/milchin/milchin.py",
-      "public_commit": "81e378aa75473780eb7696e2fb441e788fe6d2e2",
-      "public_file_url": "https://github.com/beaverbeard/milchin/blob/81e378aa75473780eb7696e2fb441e788fe6d2e2/.claude/skills/milchin/milchin.py",
-      "safe_snapshot_sha256": "44b014faf23cf8c77b18d57531f2d4947a5349c5ffdd1fd1542c41f13cab951b",
-      "sha256": "44b014faf23cf8c77b18d57531f2d4947a5349c5ffdd1fd1542c41f13cab951b"
+      "source": ".claude/skills/milchin/milchin.py",
+      "sha256": "5918ef1a04c689fe2d06284651ceeb2e56c09c280299e19dad465d2d1b0c6dd4",
+      "safe_snapshot_sha256": "5918ef1a04c689fe2d06284651ceeb2e56c09c280299e19dad465d2d1b0c6dd4",
+      "public_commit": "4cec3ac50be04ba016891c0851738279ebc5336d",
+      "public_file_url": "https://github.com/beaverbeard/milchin/blob/4cec3ac50be04ba016891c0851738279ebc5336d/.claude/skills/milchin/milchin.py"
     }
   ],
   "skills": [
     {
       "slug": "redkollegiya",
       "url": "https://github.com/beaverbeard/redkollegiya",
-      "public_commit": "fca4b440fe9a6aee712bd6a14a61a951b4a2d329",
       "archive": "redkollegiya.zip",
-      "sha256": "6b59adf6a747ea3cee1c93afeae24f1dc8b33a72ce39344ad74b6e71192f8d97"
+      "sha256": "53a307d358e64013c9818b7d44e9fc8ab6fa9904aa9a3862fb58982cac37ad44",
+      "version": "1.2.0",
+      "public_commit": "24aaab68ecf97bb73070a5c49ed53e2997235646"
     },
     {
       "slug": "vinogradov",
       "url": "https://github.com/beaverbeard/vinogradov",
-      "public_commit": "ea9b87925e59c69425d9a1cb911f0d3c57e6e6cd",
       "archive": "vinogradov.zip",
-      "sha256": "0226fb78ebb82d24cec3e1dfba803db216b01805de201acccdb6d96ea2e4d2b3"
+      "sha256": "a0c31a1e46fe120902c3a1f62e46c12fc1501d7ebc1872e2e1614f3da58c4e76",
+      "version": "1.2.0",
+      "public_commit": "9fcad2939aa03110f7a01e2e3d7602185f898da9"
     },
     {
       "slug": "bakhtin",
       "url": "https://github.com/beaverbeard/bakhtin",
-      "public_commit": "f966bd1ff0e632755141d989a30ff0dc9d662474",
       "archive": "bakhtin.zip",
-      "sha256": "b2813851fa3bbb7515a7ee5c82a2c09038731e3c599590107f65d7d0bf77d567"
+      "sha256": "2843d955a7199017ae9d2ed7c1714a863cc601db8ad4896f76a54a3ffa831a67",
+      "version": "1.2.0",
+      "public_commit": "5ddd80a19ff82c08490d5640d54098fcd6b5be8c"
     },
     {
       "slug": "chukovsky",
       "url": "https://github.com/beaverbeard/chukovsky",
-      "public_commit": "5b9166bf72c6449c9ab58ce4a1e78325ec884a91",
       "archive": "chukovsky.zip",
-      "sha256": "8fad1999bb229ddc0bce4a285bcb2a729d62be4f4f4cdb840df6a1f9549c9d69"
+      "sha256": "ac59fc06cb916c01a620d09bf803fec614ee8c2fa1c4127b2e4642c8faae9016",
+      "version": "1.1.0",
+      "public_commit": "093e5c2470f2be6a9be30589d1e8a20f8b0edecb"
     },
     {
       "slug": "agranovsky",
       "url": "https://github.com/beaverbeard/agranovsky",
-      "public_commit": "82113074cae5fa766dc0684dbbb6a30b842a96e3",
       "archive": "agranovsky.zip",
-      "sha256": "0031d3732bb93215930d711d7c33bc557fc4c6bc4f122f805491a156885d6d1a"
+      "sha256": "d4ce6ef20aa21df671c12d987fcc8598f131bf6bb96a884f1356fa3dbced6ff3",
+      "version": "1.1.0",
+      "public_commit": "5b80d588a2e58ed3df6338e03e3e98ceec83b91b"
     },
     {
       "slug": "slopotron",
       "url": "https://github.com/beaverbeard/slopotron",
-      "public_commit": "d8528f9722de5a616e022ba92e2a9770ecb671bd",
       "archive": "slopotron.zip",
-      "sha256": "21ecda8b050f4e7114efc555b8436b35f5d335e50486463a426ce36740af16f1"
+      "sha256": "7d2ae623020f3e5f23ee7ac3f9e9092fa14170d6c1cd1a04440d989b49fb5e80",
+      "version": "1.2.0",
+      "public_commit": "a2d7a24ce0c04614e6c456cb38709d0a30d132e8"
     },
     {
       "slug": "rozental",
       "url": "https://github.com/beaverbeard/rozental",
-      "public_commit": "cfb2ad330cd618e3706be3d26dd12e94ed8c201e",
       "archive": "rozental.zip",
-      "sha256": "488d3a3d3a89219d6682ffd327d6a5c140f3356df77265d3f59b72ff7d02ff0e"
+      "sha256": "3a76f264d76f0d8a0ba6eae5d7622fa8916c15320a288b040f7e96a848b2bed3",
+      "version": "1.1.0",
+      "public_commit": "991e3fa1044a9b1d1cb56dc2c027f6e2bcd043eb"
     },
     {
       "slug": "milchin",
       "url": "https://github.com/beaverbeard/milchin",
-      "public_commit": "81e378aa75473780eb7696e2fb441e788fe6d2e2",
       "archive": "milchin.zip",
-      "sha256": "fd8f9502a30ca9921799ef010292b6ea5b0530da833a96a264d5caeec2354ef0"
+      "sha256": "ce49fe6114730664a7d192b66213ecf1ac19dbdb4a969faca49117985b560441",
+      "version": "1.1.0",
+      "public_commit": "4cec3ac50be04ba016891c0851738279ebc5336d"
     }
-  ]
+  ],
+  "status": "published"
 }
