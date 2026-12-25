@@ -8,11 +8,13 @@ from pathlib import Path
 SKILL = Path(__file__).resolve().parents[1] / ".claude/skills/slopotron"
 
 
-def check(text, *args):
-    return json.loads(subprocess.check_output(
+def check(text, *args, rhythm=False):
+    hits = json.loads(subprocess.check_output(
         [sys.executable, "-B", str(SKILL / "scripts/markers.py"), *args],
         input=text, encoding="utf-8",
     ))
+    # Rhythm describes the whole text; the examples here label single matches.
+    return [h for h in hits if (h["kind"] == "rhythm") == rhythm]
 
 
 class Markers(unittest.TestCase):
@@ -53,6 +55,40 @@ class Markers(unittest.TestCase):
             self.assertIn(path, core)
             full += (SKILL / path).read_text(encoding="utf-8")
         self.assertEqual(full.count("- [ ]"), 125)
+
+
+class ModelHabits(unittest.TestCase):
+    def test_chat_heading_is_not_a_prose_subject(self):
+        self.assertEqual(check("Вариант 2 выбрали после проверки."), [])
+        self.assertEqual([h["match"] for h in check("Вариант 2:")], ["Вариант 2"])
+
+    def test_rhythm_excludes_direct_speech(self):
+        text = "«" + ("Я дошёл до пустого дома. " * 5).strip() + "»"
+        self.assertEqual(check(text, rhythm=True), [])
+
+    def test_modern_phrases_and_chat_remains(self):
+        examples = [
+            ("Это не просто цифры, а новый взгляд.", ["Это не просто цифры, а"]),
+            ("Удалёнка — это не просто формат работы, это образ мышления.", ["это не просто формат работы, это"]),
+            ("Качество играет ключевую роль и открывает новые горизонты.", ["играет ключевую роль", "новые горизонты"]),
+            ("Это позволяет экономить.", ["Это позволяет"]),
+            ("Конечно! Вот письмо.\nТекст.\nХотите, чтобы я сократил?", ["Конечно! Вот", "Хотите, чтобы я"]),
+            ("Здравствуйте, [Имя клиента]!\n[Ваша должность]\n[часы работы]",
+             ["[Имя клиента]", "[Ваша должность]", "[часы работы]"]),
+            ("Я не просто устал. Он играет главную роль в пьесе. Мы вышли на новый рынок.", []),
+            ("Если нужно, позвоните. Могу прийти в пять. [смеётся] [Имя](https://site.ru)", []),
+        ]
+        for text, expected in examples:
+            with self.subTest(text=text):
+                self.assertEqual([h["match"] for h in check(text) if h["kind"] != "word"], expected)
+
+    def test_rhythm_needs_five_even_sentences(self):
+        even = "Мы открыли новый большой магазин. " * 5
+        self.assertEqual([h["match"] for h in check(even, rhythm=True)], ["<3: 0.0"])
+        self.assertEqual(check("Мы открыли новый большой магазин. " * 4, rhythm=True), [])
+        self.assertEqual(check(even, "--text-type", "interface", rhythm=True), [])
+        uneven = "Нет. Он долго шёл по мокрой пустой улице мимо закрытых магазинов и думал о доме. "
+        self.assertEqual(check(uneven * 3, rhythm=True), [])
 
 
 class Inflections(unittest.TestCase):

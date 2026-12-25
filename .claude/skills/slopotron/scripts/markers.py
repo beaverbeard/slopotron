@@ -2,6 +2,7 @@
 import argparse
 import json
 import re
+import statistics
 import sys
 from collections import Counter
 
@@ -48,7 +49,9 @@ RULES = {
     "tracking": r"utm_source=(?:openai|chatgpt\.com)(?![\w.-])",
     "wrapper": r"</?think>|:::writing\{variant=|<\|(?:im_)?end\|>|\[MASK\]",
     "placeholder": (
-        r"\[(?:конкретные примеры|скриншот|ссылка|ваше имя|дата|источник:[^]\n]+)\]"
+        r"\[(?:конкретные примеры|скриншот|ссылка|источник:[^]\n]+"
+        r"|(?:ваш[аеи]?\s+|нов(?:ая|ый|ое)\s+)?(?:имя|фамилия|должность|компания|название|дата|время|адрес|телефон|город"
+        r"|сумма|часы\s+работы|контакт\w*)(?:[\s/][^]\n]{0,40})?)\]"
         r"|https://example\.com(?=$|[\s/?#),;!>]|[.:](?![\w.-]))"
     ),
     "entity": r"&(?:mdash|ndash|nbsp|thinsp|laquo|raquo|ldquo|rdquo);",
@@ -58,6 +61,29 @@ RULES = {
         "всем известно|подводя итог|таким образом можно сделать вывод|в заключение|"
         "давайте разберёмся|давайте разберемся|представьте себе|данные говорят|практика показывает|"
         "рынок диктует|как я уже упоминал выше|как отмечалось ранее|на момент моего обучения"
+    ),
+    # Checklist sections "Почерк модели" and "Это не просто X, это Y".
+    "modern": (
+        r"(?<!\w)(?:"
+        r"дела(?:ет|ют)\s+(?:его|её|ее|их)(?=\s+\w)|(?:заставляет|стоит)\s+задуматься"
+        r"|стал[аои]?\s+(?:символом|настоящ\w+\s+(?:открыти|прорыв)\w+)"
+        r"|(?:важн|смел|решающ)\w+\s+шаг(?:ом|и|а)?|для\s+тех,\s+кто"
+        r"|вдохновля(?:ет|ют|ющ\w+)|незабываем\w+|гармони(?:я|и|ю|ей)|оставля(?:ет|ют)\s+(?:впечатление|след)"
+        r"|напомина(?:ет|ют)\s+о|мо(?:жет|гут)\s+привести\s+к|невероятно"
+        r"|игра(?:ет|ют)\s+(?:важн|ключев|значим|огромн)\w+\s+роль|нов(?:ые|ых)\s+горизонт\w+"
+        r"|(?:на|выйти\s+на)\s+новый\s+уровень|стоит\s+отметить"
+        r"|(?:это\s+)?не\s+просто\s+[^.!?,;—\n]{2,60}(?:,\s*(?:а|но(?:\s+и)?|это)|\s+[—–-]\s+это)"
+        r")(?!\w)|(?:^|(?<=[.!?…]\s))Это\s+(?:позволяет|помогает|даёт|дает)(?!\w)"
+    ),
+    # Remains of a chat reply around the text.
+    "chat": (
+        r"(?:^|(?<=[.!?…]\s))(?:"
+        r"(?:конечно|разумеется|отлично)!\s+(?:вот|давай)|вот\s+(?:вариант|пример|текст|готов\w+)[^.\n]{0,60}:"
+        r"|вариант[ \t]+\d+(?=[ \t]*[:.\-—]?[ \t]*$|[ \t]*:)|возможные\s+дополнения"
+        r"|хотите,\s+(?:чтобы\s+)?я|если\s+(?:нужно|хотите|хочешь),?\s+(?:я\s+)?(?:могу|сделаю|подготовлю)"
+        r"|могу\s+(?:сделать|подготовить|предложить|написать|адаптировать)|(?:скажи|скажите|дайте\s+знать),\s+(?:как|если)"
+        r"|надеюсь,\s+это\s+(?:поможет|полезно)|этот\s+(?:ответ|текст|вариант)\s+(?:показывает|подойд[её]т)"
+        r")(?!\w)"
     ),
     "however": phrases("однако"),
     "connector": phrases(
@@ -69,6 +95,7 @@ PATTERNS = {key: re.compile(rule, re.I) for key, rule in RULES.items()}
 BACKTICKS = re.compile(r'`+')
 INLINE_LINK_LABEL = re.compile(r"\[([^]\n]+)\](?=\([^\n)]*\))")
 LINK_DEFINITION = re.compile(r"^[ ]{0,3}\[([^]\n]+)\]:[ \t]*\S", re.M)
+RHYTHM_SENTENCES = 5  # the checklist minimum; below it the deviation means nothing
 QUOTE_END = {'«': '»', '‘': '’', '„': '“', '“': '”', '"': '"'}
 
 
@@ -135,12 +162,30 @@ def prose_lines(text):
         yield number, mask_inline_code(line)
 
 
+def rhythm(lines):
+    """Standard deviation of sentence length, in words, when the checklist calls it a signal."""
+    lengths = []
+    first = None
+    for number, line in lines:
+        # Headings, list items and labels have their own length.
+        if re.match(r"\s*(?:#|[-*•]\s|\d+[.)]|\*\*|\[|\|)", line):
+            continue
+        sizes = [len(re.findall(r"[\w-]+", s)) for s in re.split(r"(?<=[.!?…])\s+", line)]
+        lengths.extend(size for size in sizes if size)
+        first = first or (number if lengths else None)
+    if len(lengths) < RHYTHM_SENTENCES or statistics.pstdev(lengths) >= 5:
+        return []
+    spread = statistics.pstdev(lengths)
+    return [dict(kind="rhythm", line=first, column=1, match=f"{'<3' if spread < 3 else '<5'}: {spread:.1f}")]
+
+
 def scan(text, text_type="general", post=False):
     hits = []
     lines = list(prose_lines(text))
     masked = mask_quotes("\n".join(line for _, line in lines))
     reference_labels = {m[1].casefold() for m in LINK_DEFINITION.finditer(masked)}
-    for (number, _), visible in zip(lines, masked.split("\n")):
+    visible_lines = [(number, visible) for (number, _), visible in zip(lines, masked.split("\n"))]
+    for number, visible in visible_lines:
         link_starts = {m.start() for m in INLINE_LINK_LABEL.finditer(visible)}
         phrase_spans = [m.span() for m in PATTERNS["phrase"].finditer(visible)]
         for kind, pattern in PATTERNS.items():
@@ -158,6 +203,8 @@ def scan(text, text_type="general", post=False):
                 ):
                     continue
                 hits.append(dict(kind=kind, line=number, column=m.start() + 1, match=m[0]))
+    if text_type != "interface":
+        hits.extend(rhythm(visible_lines))
     counts = Counter(h["kind"] for h in hits)
     minimum = {"however": 5, "connector": 3}
     return sorted(

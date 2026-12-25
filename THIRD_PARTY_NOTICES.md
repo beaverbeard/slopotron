@@ -4,7 +4,8 @@
 
 Source: https://github.com/ilyautov/humanizer-ru
 
-Adapted checklist additions (revision 2026-11-07).
+Adapted checklist additions (revision 2026-11-07); test texts in `evals/cases.json` and the idea of the
+before/after comparison (revision 2026-12-24).
 
 ```text
 MIT License
