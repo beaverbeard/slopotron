@@ -375,10 +375,10 @@
       "skill": "milchin",
       "package_path": "milchin/SKILL.md",
       "source": ".claude/skills/milchin/SKILL.md",
-      "sha256": "71dc6cfee9e2b8d35ca8426e6a8d435c8d45c86336ef3a107f64ea8b3968b20d",
-      "safe_snapshot_sha256": "71dc6cfee9e2b8d35ca8426e6a8d435c8d45c86336ef3a107f64ea8b3968b20d",
-      "public_commit": "4cec3ac50be04ba016891c0851738279ebc5336d",
-      "public_file_url": "https://github.com/beaverbeard/milchin/blob/4cec3ac50be04ba016891c0851738279ebc5336d/.claude/skills/milchin/SKILL.md"
+      "sha256": "51c849c0812be58a317ad1e335fdeba8bbfa09d1a075f236a549be32437fdcb8",
+      "safe_snapshot_sha256": "51c849c0812be58a317ad1e335fdeba8bbfa09d1a075f236a549be32437fdcb8",
+      "public_commit": "6c98bdc35e6eb49b9d969ca274e5e62efb5f74c9",
+      "public_file_url": "https://github.com/beaverbeard/milchin/blob/6c98bdc35e6eb49b9d969ca274e5e62efb5f74c9/.claude/skills/milchin/SKILL.md"
     },
     {
       "skill": "milchin",
@@ -386,8 +386,8 @@
       "source": ".claude/skills/milchin/agents/openai.yaml",
       "sha256": "e010d15848a1740f9e3db058ef2c54e12f38c99e5245b97f4815390b631dc151",
       "safe_snapshot_sha256": "e010d15848a1740f9e3db058ef2c54e12f38c99e5245b97f4815390b631dc151",
-      "public_commit": "4cec3ac50be04ba016891c0851738279ebc5336d",
-      "public_file_url": "https://github.com/beaverbeard/milchin/blob/4cec3ac50be04ba016891c0851738279ebc5336d/.claude/skills/milchin/agents/openai.yaml"
+      "public_commit": "6c98bdc35e6eb49b9d969ca274e5e62efb5f74c9",
+      "public_file_url": "https://github.com/beaverbeard/milchin/blob/6c98bdc35e6eb49b9d969ca274e5e62efb5f74c9/.claude/skills/milchin/agents/openai.yaml"
     },
     {
       "skill": "milchin",
@@ -395,8 +395,8 @@
       "source": ".claude/skills/milchin/assets/brand/icon-milchin.png",
       "sha256": "69a5d58a7d198a1d827acad9953eb5b3754b31d3ec25eca2d1b022abc6b634d7",
       "safe_snapshot_sha256": "69a5d58a7d198a1d827acad9953eb5b3754b31d3ec25eca2d1b022abc6b634d7",
-      "public_commit": "4cec3ac50be04ba016891c0851738279ebc5336d",
-      "public_file_url": "https://github.com/beaverbeard/milchin/blob/4cec3ac50be04ba016891c0851738279ebc5336d/.claude/skills/milchin/assets/brand/icon-milchin.png"
+      "public_commit": "6c98bdc35e6eb49b9d969ca274e5e62efb5f74c9",
+      "public_file_url": "https://github.com/beaverbeard/milchin/blob/6c98bdc35e6eb49b9d969ca274e5e62efb5f74c9/.claude/skills/milchin/assets/brand/icon-milchin.png"
     },
     {
       "skill": "milchin",
@@ -404,17 +404,17 @@
       "source": ".claude/skills/milchin/assets/brand/icon-milchin.svg",
       "sha256": "c8e277397e93f5ae9277fc807dd51f250587adcad2dd5209b09f3e58fa3da1b8",
       "safe_snapshot_sha256": "c8e277397e93f5ae9277fc807dd51f250587adcad2dd5209b09f3e58fa3da1b8",
-      "public_commit": "4cec3ac50be04ba016891c0851738279ebc5336d",
-      "public_file_url": "https://github.com/beaverbeard/milchin/blob/4cec3ac50be04ba016891c0851738279ebc5336d/.claude/skills/milchin/assets/brand/icon-milchin.svg"
+      "public_commit": "6c98bdc35e6eb49b9d969ca274e5e62efb5f74c9",
+      "public_file_url": "https://github.com/beaverbeard/milchin/blob/6c98bdc35e6eb49b9d969ca274e5e62efb5f74c9/.claude/skills/milchin/assets/brand/icon-milchin.svg"
     },
     {
       "skill": "milchin",
       "package_path": "milchin/milchin.py",
       "source": ".claude/skills/milchin/milchin.py",
-      "sha256": "5918ef1a04c689fe2d06284651ceeb2e56c09c280299e19dad465d2d1b0c6dd4",
-      "safe_snapshot_sha256": "5918ef1a04c689fe2d06284651ceeb2e56c09c280299e19dad465d2d1b0c6dd4",
-      "public_commit": "4cec3ac50be04ba016891c0851738279ebc5336d",
-      "public_file_url": "https://github.com/beaverbeard/milchin/blob/4cec3ac50be04ba016891c0851738279ebc5336d/.claude/skills/milchin/milchin.py"
+      "sha256": "6b1f72713ae54aab252e9b4dfad98db70f6e170ac7bc3f4955de4a8f7051ccd3",
+      "safe_snapshot_sha256": "6b1f72713ae54aab252e9b4dfad98db70f6e170ac7bc3f4955de4a8f7051ccd3",
+      "public_commit": "6c98bdc35e6eb49b9d969ca274e5e62efb5f74c9",
+      "public_file_url": "https://github.com/beaverbeard/milchin/blob/6c98bdc35e6eb49b9d969ca274e5e62efb5f74c9/.claude/skills/milchin/milchin.py"
     },
     {
       "skill": "slopotron",
@@ -720,7 +720,7 @@
       "url": "https://github.com/beaverbeard/redkollegiya",
       "archive": "redkollegiya.zip",
       "sha256": "2478785d76f7e39ccd654761f879b700531a0f6948afc76ca152f4760c99eb83",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "public_commit": "b40035738cd99805d69daec94370b28de52dc1cb"
     },
     {
@@ -760,7 +760,7 @@
       "url": "https://github.com/beaverbeard/slopotron",
       "archive": "slopotron.zip",
       "sha256": "d29f0fc048bcffcdf834ef81e0f533b4e168bb282d7964aa5d059d101a967ebd",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "public_commit": "abff2af90b3638aecd4ea3b8004bfdd4bb563d48"
     },
     {
@@ -775,9 +775,9 @@
       "slug": "milchin",
       "url": "https://github.com/beaverbeard/milchin",
       "archive": "milchin.zip",
-      "sha256": "ce49fe6114730664a7d192b66213ecf1ac19dbdb4a969faca49117985b560441",
-      "version": "1.1.0",
-      "public_commit": "4cec3ac50be04ba016891c0851738279ebc5336d"
+      "sha256": "cdf9651f41100876f692c3e0a940010548c153e5631ed162ee074b18cd8dc33e",
+      "version": "1.1.1",
+      "public_commit": "6c98bdc35e6eb49b9d969ca274e5e62efb5f74c9"
     }
   ],
   "status": "published"
