@@ -44,6 +44,20 @@ def anchors(path):
 
 
 class PackageTests(unittest.TestCase):
+    def test_research_scope_matches_the_release_descriptions(self):
+        source = read("docs/RESEARCH.md")
+        labels = ("Записи человеческих постов в основной серии", "Генерации в двух сериях",
+                  "Изученные работы", "Работы по русскоязычной квоте",
+                  "Наблюдения из работ", "Редакторские вопросы в атласе")
+        values = [int(re.search(rf"\| {label} \| (\d+) \|", source)[1])
+                  for label in labels]
+        self.assertLessEqual(values[3], values[2])
+        self.assertEqual(source, read(".claude/skills/slopotron/references/research.md"))
+        for description in (SKILL.split("---", 2)[1], read("README.md"), read("README.en.md")):
+            numbers = {int(re.sub(r"\D", "", token))
+                       for token in re.findall(r"\d{1,3}(?:[ ,\u00a0\u202f]\d{3})+|\d+", description)}
+            self.assertTrue(set(values).issubset(numbers), (values, numbers))
+
     def test_discovery(self):
         self.assertEqual(MANIFEST["name"], "slopotron")
         self.assertEqual(MANIFEST["skills"], ["./.claude/skills/"])
@@ -65,11 +79,9 @@ class PackageTests(unittest.TestCase):
 
     def test_report_format(self):
         report = SKILL.split("## Формат вывода", 1)[1].split("```", 2)[1]
-        self.assertIn("| # | Серьёзность | Категория | Нарушение | Цитата | Правка |", report)
+        self.assertIn("| # | Серьёзность | Категория | Последствие для читателя | Цитата | Правка или вопрос |", report)
         self.assertIn("только в Fix-режиме", report)
-        self.assertIn("X/7", report)
-        checklist = SKILL.split("### Живой текст (диагностика)", 1)[1].split("---", 1)[0]
-        self.assertEqual(checklist.count("- [ ]"), 7)
+        self.assertIn("## Голос", report)
 
     def test_local_links_resolve(self):
         for guide in GUIDES:
@@ -101,6 +113,20 @@ class PackageTests(unittest.TestCase):
                 source = ROOT / "LICENSE" if relative == "LICENSE" else SKILL_DIR / relative
                 with self.subTest(file=name):
                     self.assertEqual(package.read(name), source.read_bytes())
+
+    def test_atlas_questions_are_reachable_in_the_download(self):
+        atlas_path = "slopotron/references/atlas.md"
+        with zipfile.ZipFile(ROOT / "docs/downloads/slopotron.zip") as package:
+            core = package.read("slopotron/SKILL.md").decode()
+            self.assertIn("](references/atlas.md)", core)
+            index = package.read(atlas_path).decode()
+            links = re.findall(r"\[([RI]\d{3})\]\((atlas/\d+\.md)#([ri]\d{3})\)", index)
+            self.assertEqual(len(links), 100)
+            self.assertEqual(len({code for code, _, _ in links}), 100)
+            for code, path, anchor in links:
+                self.assertEqual(anchor, code.lower())
+                page = package.read("slopotron/references/" + path).decode()
+                self.assertIn("## " + code, page.splitlines())
 
     def test_collection_contains_the_same_slopotron_download(self):
         downloads = ROOT / "docs/downloads"

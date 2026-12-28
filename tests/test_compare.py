@@ -62,6 +62,18 @@ class Compare(unittest.TestCase):
         safe = "Если договор продлён, номер отправьте в офис и сохраняйте карточку."
         self.assertEqual(compare(before, safe), set())
 
+    def test_deadline_and_itemized_amount_hints(self):
+        examples = [
+            ("Заявки принимаем до среды включительно.", "Заявки принимаем до среды.", "граница срока"),
+            ("Ремонт стоит 48 000 ₽. Выезд оплачивается отдельно.",
+             "Ремонт стоит 48 000 ₽. Выезд входит в цену.", "состав суммы: отдельно"),
+            ("Обучение оплачивается отдельно. Доставка оплачивается отдельно.",
+             "Обучение и доставка входят в стоимость.", "состав суммы: входит"),
+        ]
+        for before, after, signal in examples:
+            with self.subTest(signal=signal):
+                self.assertIn(signal, {kind for _, kind in compare(before, after)})
+
     def test_leaves_faithful_edits_alone(self):
         examples = [
             ("Анна получила 30 рублей, Борис 50 рублей.", "Борис получил 50 рублей, Анна 30 рублей."),
