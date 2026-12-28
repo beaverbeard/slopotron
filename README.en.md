@@ -9,7 +9,14 @@
 
 **Built specifically for Russian.** Clears out the AI slop and clichés everyone is sick of.
 
-[How to install](#how-to-install) · [Example tasks](#example-tasks)
+[How to install](#how-to-install) · [Example tasks](#example-tasks) · [Research](#research)
+
+## Research
+
+- **September corpus study.** The main human sample contained **459 post records**. The two comparison series contained **989 outputs from nine models**. The results helped revise the rule on sentence fragments. A fragment alone no longer triggers a suggestion to merge it into the neighboring sentence.
+- **Research for 2.0.** We reviewed **700 additional publications, studies, and discussions**, including **571** in the Russian-language subset. We turned **3,475 observations** into an atlas of **100 editorial questions**.
+
+We developed and tested the rules from June to December 2026. [What we studied at each stage (in Russian)](docs/RESEARCH.md)
 
 ## How it works
 
