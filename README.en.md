@@ -13,10 +13,9 @@
 
 ## Research
 
-- **September corpus study.** The main human sample contained **459 post records**. The two comparison series contained **989 outputs from nine models**. The results helped revise the rule on sentence fragments. A fragment alone no longer triggers a suggestion to merge it into the neighboring sentence.
-- **Research for 2.0.** We reviewed **700 additional publications, studies, and discussions**, including **571** in the Russian-language subset. We turned **3,475 observations** into an atlas of **100 editorial questions**.
+**459 records of human-written posts** and **989 outputs from nine models** in the corpus study. A separate study covered **700 additional works**, including **571** in the Russian-language subset, and recorded **3,475 observations**.
 
-We developed and tested the rules from June to December 2026. [What we studied at each stage (in Russian)](docs/RESEARCH.md)
+[How we studied AI slop in Russian (in Russian)](docs/RESEARCH.md)
 
 ## How it works
 

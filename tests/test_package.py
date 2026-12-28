@@ -53,10 +53,16 @@ class PackageTests(unittest.TestCase):
                   for label in labels]
         self.assertLessEqual(values[3], values[2])
         self.assertEqual(source, read(".claude/skills/slopotron/references/research.md"))
-        for description in (SKILL.split("---", 2)[1], read("README.md"), read("README.en.md")):
+        # The READMEs show data volume; the skill also describes the resulting atlas.
+        descriptions = (
+            (SKILL.split("---", 2)[1], values),
+            (read("README.md"), values[:-1]),
+            (read("README.en.md"), values[:-1]),
+        )
+        for description, expected in descriptions:
             numbers = {int(re.sub(r"\D", "", token))
                        for token in re.findall(r"\d{1,3}(?:[ ,\u00a0\u202f]\d{3})+|\d+", description)}
-            self.assertTrue(set(values).issubset(numbers), (values, numbers))
+            self.assertTrue(set(expected).issubset(numbers), (expected, numbers))
 
     def test_discovery(self):
         self.assertEqual(MANIFEST["name"], "slopotron")
