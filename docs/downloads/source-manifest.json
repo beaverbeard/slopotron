@@ -672,10 +672,10 @@
       "skill": "redkollegiya",
       "package_path": "redkollegiya/SKILL.md",
       "source": ".claude/skills/redkollegiya/SKILL.md",
-      "sha256": "f3bf72cd41bb797b5239713048908e1a419f3fc5b5ce205d96446e464a4a8635",
-      "safe_snapshot_sha256": "f3bf72cd41bb797b5239713048908e1a419f3fc5b5ce205d96446e464a4a8635",
-      "public_commit": "b40035738cd99805d69daec94370b28de52dc1cb",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/b40035738cd99805d69daec94370b28de52dc1cb/.claude/skills/redkollegiya/SKILL.md"
+      "sha256": "2cf8387c4decc826045297ae63ce193b2e306d225901937bcce551755a65fc93",
+      "safe_snapshot_sha256": "2cf8387c4decc826045297ae63ce193b2e306d225901937bcce551755a65fc93",
+      "public_commit": "5da7caec587d39a8dca2577655ffb96c55c159e5",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/5da7caec587d39a8dca2577655ffb96c55c159e5/.claude/skills/redkollegiya/SKILL.md"
     },
     {
       "skill": "redkollegiya",
@@ -683,8 +683,8 @@
       "source": ".claude/skills/redkollegiya/agents/openai.yaml",
       "sha256": "bfecbf2bc4229a48e1ef28b9a6c4e5db2660b74a5c1280e16392722a1c771364",
       "safe_snapshot_sha256": "bfecbf2bc4229a48e1ef28b9a6c4e5db2660b74a5c1280e16392722a1c771364",
-      "public_commit": "b40035738cd99805d69daec94370b28de52dc1cb",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/b40035738cd99805d69daec94370b28de52dc1cb/.claude/skills/redkollegiya/agents/openai.yaml"
+      "public_commit": "5da7caec587d39a8dca2577655ffb96c55c159e5",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/5da7caec587d39a8dca2577655ffb96c55c159e5/.claude/skills/redkollegiya/agents/openai.yaml"
     },
     {
       "skill": "redkollegiya",
@@ -692,8 +692,8 @@
       "source": ".claude/skills/redkollegiya/apply.py",
       "sha256": "d951c51064fbd6e0a8422686175b6cc51f95546ae761564595f6f2bbc344bb22",
       "safe_snapshot_sha256": "d951c51064fbd6e0a8422686175b6cc51f95546ae761564595f6f2bbc344bb22",
-      "public_commit": "b40035738cd99805d69daec94370b28de52dc1cb",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/b40035738cd99805d69daec94370b28de52dc1cb/.claude/skills/redkollegiya/apply.py"
+      "public_commit": "5da7caec587d39a8dca2577655ffb96c55c159e5",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/5da7caec587d39a8dca2577655ffb96c55c159e5/.claude/skills/redkollegiya/apply.py"
     },
     {
       "skill": "redkollegiya",
@@ -701,8 +701,8 @@
       "source": ".claude/skills/redkollegiya/assets/brand/icon-redkollegiya.png",
       "sha256": "3d10f2b8bd4cc3c1f7f329fd6ae76ee083f53c162a578c899cb8321522fe1fe7",
       "safe_snapshot_sha256": "3d10f2b8bd4cc3c1f7f329fd6ae76ee083f53c162a578c899cb8321522fe1fe7",
-      "public_commit": "b40035738cd99805d69daec94370b28de52dc1cb",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/b40035738cd99805d69daec94370b28de52dc1cb/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.png"
+      "public_commit": "5da7caec587d39a8dca2577655ffb96c55c159e5",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/5da7caec587d39a8dca2577655ffb96c55c159e5/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.png"
     },
     {
       "skill": "redkollegiya",
@@ -710,8 +710,8 @@
       "source": ".claude/skills/redkollegiya/assets/brand/icon-redkollegiya.svg",
       "sha256": "1a90fb7fd83a5498214d21fb38624d421f913c1f789cb1d3c0c60a321ab14930",
       "safe_snapshot_sha256": "1a90fb7fd83a5498214d21fb38624d421f913c1f789cb1d3c0c60a321ab14930",
-      "public_commit": "b40035738cd99805d69daec94370b28de52dc1cb",
-      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/b40035738cd99805d69daec94370b28de52dc1cb/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.svg"
+      "public_commit": "5da7caec587d39a8dca2577655ffb96c55c159e5",
+      "public_file_url": "https://github.com/beaverbeard/redkollegiya/blob/5da7caec587d39a8dca2577655ffb96c55c159e5/.claude/skills/redkollegiya/assets/brand/icon-redkollegiya.svg"
     }
   ],
   "skills": [
@@ -719,9 +719,9 @@
       "slug": "redkollegiya",
       "url": "https://github.com/beaverbeard/redkollegiya",
       "archive": "redkollegiya.zip",
-      "sha256": "2478785d76f7e39ccd654761f879b700531a0f6948afc76ca152f4760c99eb83",
-      "version": "1.3.1",
-      "public_commit": "b40035738cd99805d69daec94370b28de52dc1cb"
+      "sha256": "97f39b4f7497d01f7e484fac0d8c1fdaa57f4d9b95c4244f49025d8112a308d6",
+      "version": "1.3.2",
+      "public_commit": "5da7caec587d39a8dca2577655ffb96c55c159e5"
     },
     {
       "slug": "vinogradov",
@@ -760,7 +760,7 @@
       "url": "https://github.com/beaverbeard/slopotron",
       "archive": "slopotron.zip",
       "sha256": "d29f0fc048bcffcdf834ef81e0f533b4e168bb282d7964aa5d059d101a967ebd",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "public_commit": "abff2af90b3638aecd4ea3b8004bfdd4bb563d48"
     },
     {

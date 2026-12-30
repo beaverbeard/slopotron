@@ -1,7 +1,7 @@
 {
   "name": "slopotron",
   "displayName": "Слопотрон",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Для русского языка · For Russian. Очищает тексты от нейрослопа и AI-клише, которые всех бесят. / Clears out the AI slop and clichés everyone is sick of. Шесть месяцев исследований: 459 записей постов, 989 генераций и ещё 700 работ. / Six months of research: 459 post records, 989 model outputs and 700 further works.",
   "author": {
     "name": "Rodion Scryabin (beaverbeard)",
